@@ -1,0 +1,210 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+  <title>Manual briefing · Wednesday, 9 December 2026 · Finsum</title>
+  <style>
+    :root { color-scheme: light; --ink:#18342f; --muted:#596a65; --paper:#f2f3ee; --line:#d9e0d7; --green:#225448; --gold:#986519; }
+    * { box-sizing:border-box; }
+    html { scroll-behavior:smooth; }
+    body { margin:0; background:var(--paper); color:var(--ink); font:16px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif; }
+    a { color:#225448; text-decoration-thickness:1px; text-underline-offset:3px; overflow-wrap:anywhere; }
+    a:hover { color:#103e30; }
+    a:focus-visible, summary:focus-visible { outline:3px solid #aa7626; outline-offset:4px; }
+    h1,h2,h3,h4,p { margin:0; }
+    h1,h2,h3 { line-height:1.22; text-wrap:balance; }
+    h1,h3 { font-family:Georgia,"Times New Roman",serif; font-weight:500; }
+    h1 { font-size:clamp(2.3rem,5vw,3.75rem); letter-spacing:-.045em; margin:12px 0 14px; }
+    h2 { font-size:.78rem; font-weight:750; letter-spacing:.12em; text-transform:uppercase; }
+    h3 { font-size:1.65rem; letter-spacing:-.025em; }
+    h4 { font-size:.8rem; font-weight:750; letter-spacing:.03em; margin-bottom:4px; }
+    .page { max-width:1160px; margin:0 auto; padding:0 36px 36px; }
+    .masthead { border-bottom:2px solid var(--ink); display:flex; align-items:center; justify-content:space-between; gap:24px; padding:26px 0 20px; }
+    .brand { font-size:1.25rem; letter-spacing:.2em; font-weight:850; }
+    .brand-note { font-size:.74rem; letter-spacing:.07em; text-transform:uppercase; color:var(--muted); text-align:right; }
+    .hero { padding:38px 0 28px; }
+    .eyebrow { color:var(--muted); font-size:.8rem; font-weight:650; }
+    .hero-deck { max-width:810px; font-size:1.13rem; line-height:1.65; white-space:pre-line; }
+    .overview-sources { margin-top:10px; font-size:.75rem; color:var(--muted); display:flex; align-items:center; gap:7px; flex-wrap:wrap; }
+    .report-meta { margin-top:22px; display:flex; flex-wrap:wrap; gap:6px 24px; color:var(--muted); font-size:.77rem; }
+    .report-meta strong { color:var(--ink); font-weight:650; }
+    .demo-notice,.coverage-notice { border:1px solid #dab773; background:#fff3d8; padding:13px 18px; margin:20px 0 0; font-size:.85rem; border-radius:5px; }
+    .coverage-notice { background:#fbf5e8; margin:0 0 24px; }
+    .layout { display:grid; grid-template-columns:minmax(0,1fr) 300px; gap:36px; align-items:start; }
+    .section-heading { padding:16px 0; border-top:1px solid var(--line); }
+    .story { background:#fff; border:1px solid var(--line); border-radius:7px; padding:28px 30px 24px; margin-bottom:18px; overflow-wrap:anywhere; }
+    .story-meta { display:flex; align-items:center; gap:14px; margin-bottom:13px; }
+    .story-number { font:500 1.22rem Georgia,serif; color:#76837b; }
+    .status { font-size:.63rem; letter-spacing:.08em; text-transform:uppercase; font-weight:750; border-radius:3px; padding:3px 8px; }
+    .status.new { color:#285248; background:#eaf2ed; }
+    .status.updated { color:#80530f; background:#faf0da; }
+    .facts { margin-top:16px; white-space:pre-line; }
+    .impact { border-left:3px solid #90af9d; padding:1px 0 1px 16px; margin-top:22px; }
+    .impact p { font-size:.94rem; white-space:pre-line; }
+    .market-tags { list-style:none; display:flex; flex-wrap:wrap; gap:6px; padding:0; margin:18px 0 0; }
+    .market-tags li { font-size:.7rem; color:#50625a; border:1px solid #dfe5df; border-radius:3px; padding:2px 8px; }
+    .uncertainty { color:var(--muted); font-size:.82rem; margin-top:18px; white-space:pre-line; }
+    .uncertainty strong { display:block; color:#475d53; font-size:.73rem; margin-bottom:4px; }
+    .story-sources { border-top:1px solid #e8ece6; padding-top:14px; margin-top:20px; font-size:.75rem; display:flex; align-items:center; gap:7px; flex-wrap:wrap; }
+    .story-sources>span:first-child { margin-right:3px; color:var(--muted); }
+    .citation { font-weight:650; text-decoration:none; padding:2px; }
+    .citation:hover { text-decoration:underline; }
+    .source-unavailable { color:#89571b; font-size:.75rem; }
+    .reported-statement { background:#f6f5ef; padding:13px 15px; margin-top:18px; border-radius:4px; font-size:.78rem; }
+    .reported-statement strong { display:block; font-size:.74rem; margin-bottom:3px; }
+    .reported-statement p { color:var(--muted); }
+    .sidebar-section { margin-bottom:30px; }
+    .upcoming-list { list-style:none; margin:0; padding:0; }
+    .upcoming-list li { margin-bottom:20px; padding-bottom:20px; border-bottom:1px solid var(--line); }
+    .event-time { color:var(--muted); font-size:.74rem; font-weight:650; margin-bottom:6px; }
+    .upcoming-list h3 { font-size:1.17rem; margin-bottom:8px; line-height:1.35; }
+    .source-list { margin:0; padding-left:22px; font-size:.79rem; }
+    .source-list li { padding:0 0 20px 3px; scroll-margin-top:20px; overflow-wrap:anywhere; }
+    .source-list li::marker { font-weight:700; color:var(--green); }
+    .source-list li:target { background:#fff3d8; border-radius:3px; }
+    .source-name { display:block; text-transform:uppercase; letter-spacing:.04em; font-size:.64rem; font-weight:750; margin-bottom:4px; }
+    .source-title { display:block; line-height:1.5; }
+    .source-date { display:block; color:var(--muted); font-size:.67rem; margin-top:5px; }
+    .muted { color:var(--muted); font-size:.81rem; }
+    .quiet { border:1px solid var(--line); border-radius:7px; background:white; padding:32px; margin-bottom:24px; }
+    .quiet h3 { margin-bottom:12px; }
+    .quiet p { color:var(--muted); font-size:.92rem; }
+    .disclosures { margin:28px 0; padding-top:24px; border-top:1px solid var(--ink); }
+    .disclosures>h2 { margin-bottom:10px; }
+    .disclosure-grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:16px; margin:18px 0; }
+    .disclosure-item { padding:22px; background:white; border:1px solid var(--line); border-radius:7px; overflow-wrap:anywhere; }
+    .disclosure-item h3 { font-size:1.3rem; margin:10px 0; }
+    .disclosure-heading { display:flex; align-items:center; gap:10px; font-size:.75rem; color:var(--muted); }
+    .disclosure-person,.disclosure-link,.disclosure-flags { font-size:.78rem; margin-top:9px; }
+    .disclosure-amount { font-size:1.3rem; margin:12px 0 4px; }
+    .disclosure-amount>span { font-size:.7rem; color:var(--muted); }
+    .disclosure-warning { margin-top:12px; padding:12px 16px; background:#fbf5e8; border:1px solid #dab773; border-radius:5px; font-size:.83rem; }
+    .disclosure-coverage ul,.disclosure-notes { padding-left:20px; font-size:.78rem; color:var(--muted); }
+    .disclosure-coverage li { margin:12px 0; }
+    .disclosure-notes { margin-top:14px; }
+    @media(max-width:580px) { .disclosure-grid { grid-template-columns:1fr; } }
+    .coverage { margin-top:24px; border-top:1px solid var(--ink); padding-top:22px; scroll-margin-top:20px; }
+    .coverage>h2 { margin-bottom:15px; }
+    .coverage-notes { padding-left:20px; margin:0 0 20px; font-size:.83rem; color:var(--muted); }
+    .coverage-notes li { margin-bottom:6px; }
+    details { border:1px solid var(--line); border-radius:5px; padding:13px 18px; }
+    summary { cursor:pointer; font-size:.8rem; font-weight:650; }
+    .source-statuses { list-style:none; margin:18px 0 0; padding:0; display:grid; grid-template-columns:1fr 1fr; gap:16px 28px; }
+    .source-statuses li { font-size:.73rem; overflow-wrap:anywhere; }
+    .source-statuses li>div { display:flex; flex-wrap:wrap; gap:8px; align-items:center; }
+    .source-statuses li>span,.source-statuses li>p { display:block; color:var(--muted); margin-top:5px; }
+    .availability { font-size:.6rem; text-transform:uppercase; font-weight:700; letter-spacing:.03em; }
+    .available { color:#31714f; }
+    .unavailable { color:#97601b; }
+    .report-footer { display:flex; flex-wrap:wrap; justify-content:space-between; gap:8px 24px; color:var(--muted); font-size:.68rem; padding-top:25px; }
+    .sr-only { position:absolute; width:1px; height:1px; padding:0; margin:-1px; overflow:hidden; clip:rect(0,0,0,0); white-space:nowrap; border:0; }
+    @media(max-width:900px) { .layout { grid-template-columns:minmax(0,1fr); gap:12px; } .sidebar { display:grid; grid-template-columns:1fr 1fr; gap:28px; } }
+    @media(max-width:580px) { .page { padding:0 18px 26px; } .masthead { gap:12px; padding-top:20px; } .brand-note { font-size:.6rem; max-width:135px; } .hero { padding-top:26px; } .hero-deck { font-size:1rem; } .story { padding:23px 20px 20px; } .story h3 { font-size:1.45rem; } .sidebar,.source-statuses { grid-template-columns:1fr; } .sidebar { gap:0; } .report-meta { display:block; } .report-meta>span { display:block; margin-top:6px; } }
+    @media print { body { background:white; font-size:10pt; } .page { max-width:none; padding:0; } .layout { display:block; } .sidebar { display:block; } .story { break-inside:avoid; border-radius:0; padding:18px 20px; } .story h3 { font-size:17pt; } a { color:inherit; } h1 { font-size:30pt; } .hero { padding-top:20px; } .source-list { columns:2; column-gap:28px; } .source-list li { break-inside:avoid; } details:not([open])>.source-statuses { display:none; } .demo-notice,.coverage-notice { print-color-adjust:exact; } }
+  </style>
+</head>
+<body>
+  <div class="page">
+    <header class="masthead"><div class="brand">FINSUM</div><p class="brand-note">Global developments<br>US &amp; European equities</p></header>
+    
+    <main>
+      <section class="hero" aria-labelledby="report-title">
+        <p class="eyebrow">Wednesday, 9 December 2026 · Europe/Berlin</p>
+        <h1 id="report-title">Manual briefing</h1>
+        <p class="hero-deck">Treasury yields edged lower ahead of the Fed decision as reports of White House pressure on rate setters added to the policy backdrop. Elsewhere, US chip-diversion charges, a Houthi strike in Riyadh and signs of a broader Chinese slowdown highlight trade, energy and demand risks for global equities.</p>
+        <div class="overview-sources"><span>Overview sources</span> <a class="citation" href="#source-1" aria-label="Source 1: CNBC World">[1]</a> <a class="citation" href="#source-2" aria-label="Source 2: Guardian Business">[2]</a> <a class="citation" href="#source-3" aria-label="Source 3: Guardian Business">[3]</a> <a class="citation" href="#source-4" aria-label="Source 4: Guardian World">[4]</a> <a class="citation" href="#source-5" aria-label="Source 5: CNBC World">[5]</a></div>
+        <div class="report-meta"><span><strong>Generated</strong> <time datetime="2026-12-09T10:03:21.726Z">09 Dec 2026, 11:03 CET</time></span><span><strong>Coverage</strong> <time datetime="2026-12-08T16:07:52.005Z">08 Dec 2026, 17:07 CET</time> – <time datetime="2026-12-09T10:02:58.624Z">09 Dec 2026, 11:02 CET</time></span></div>
+      </section>
+      <aside class="coverage-notice" role="note"><strong>Coverage is incomplete.</strong> <a href="#coverage">Read the coverage notes</a>.</aside>
+      <div class="layout">
+        <section class="developments" aria-labelledby="developments-title">
+          <h2 class="section-heading" id="developments-title">Material developments</h2>
+          <article class="story" aria-labelledby="story-1">
+      <div class="story-meta"><span class="story-number">01</span><span class="status updated">Updated</span></div>
+      <h3 id="story-1">Treasury yields ease as Fed decision approaches</h3>
+      <p class="facts">Treasury yields fell Wednesday ahead of the Fed’s final rate decision of 2026. The Guardian reports that Trump aide Natalie Harp emailed Fed board members urging rate cuts; CNBC says the email conveyed the president’s views.</p>
+      
+      <div class="impact"><h4>Why it matters</h4><p>The decision and the perceived independence of rate setting matter for borrowing costs and equity valuations.</p></div>
+      <ul class="market-tags" aria-label="Affected markets and sectors"><li>US Treasuries</li><li>US equities</li></ul>
+      <p class="uncertainty"><strong>What remains uncertain</strong> The decision was pending; the reported pressure does not establish its outcome or explain the yield move.</p>
+      <div class="story-sources"><span>Sources</span> <a class="citation" href="#source-1" aria-label="Source 1: CNBC World">[1]</a> <a class="citation" href="#source-2" aria-label="Source 2: Guardian Business">[2]</a> <a class="citation" href="#source-6" aria-label="Source 6: CNBC World">[6]</a></div>
+    </article><article class="story" aria-labelledby="story-2">
+      <div class="story-meta"><span class="story-number">02</span><span class="status updated">Updated</span></div>
+      <h3 id="story-2">US charges three in Nvidia technology diversion case</h3>
+      <p class="facts">The Justice Department charged three people with allegedly conspiring to divert servers containing Nvidia technology to China. CNBC also reports that multiple Megaspeed executives were reportedly in contact with China’s top spy agency.</p>
+      
+      <div class="impact"><h4>Why it matters</h4><p>The case highlights export-control and distribution risks for chipmakers and their customers.</p></div>
+      <ul class="market-tags" aria-label="Affected markets and sectors"><li>US semiconductors</li><li>AI infrastructure</li></ul>
+      <p class="uncertainty"><strong>What remains uncertain</strong> The diversion allegations are charges, not proven findings; the available reporting does not establish an earnings impact.</p>
+      <div class="story-sources"><span>Sources</span> <a class="citation" href="#source-3" aria-label="Source 3: Guardian Business">[3]</a> <a class="citation" href="#source-7" aria-label="Source 7: CNBC World">[7]</a></div>
+    </article><article class="story" aria-labelledby="story-3">
+      <div class="story-meta"><span class="story-number">03</span><span class="status new">New</span></div>
+      <h3 id="story-3">Houthi projectile strikes Riyadh landmark</h3>
+      <p class="facts">A Houthi projectile damaged Riyadh’s Kingdom Tower and injured 13 people, Saudi civil defence said, according to the Guardian.</p>
+      
+      <div class="impact"><h4>Why it matters</h4><p>Further regional escalation could affect energy prices and supply-chain costs for US and European businesses.</p></div>
+      <ul class="market-tags" aria-label="Affected markets and sectors"><li>Oil</li><li>Energy equities</li><li>Transportation</li></ul>
+      <p class="uncertainty"><strong>What remains uncertain</strong> The supplied reports do not establish an oil-supply disruption or a market reaction to this attack.</p>
+      <div class="story-sources"><span>Sources</span> <a class="citation" href="#source-4" aria-label="Source 4: Guardian World">[4]</a></div>
+    </article><article class="story" aria-labelledby="story-4">
+      <div class="story-meta"><span class="story-number">04</span><span class="status new">New</span></div>
+      <h3 id="story-4">China slowdown broadens</h3>
+      <p class="facts">CNBC reports that Chinese manufacturing activity contracted and export growth missed expectations as the economy slowed in recent months. Its headline says economists warn of a return to producer deflation next year.</p>
+      
+      <div class="impact"><h4>Why it matters</h4><p>Persistent weakness could weigh on demand and pricing for European and US companies exposed to China.</p></div>
+      <ul class="market-tags" aria-label="Affected markets and sectors"><li>European equities</li><li>US multinational equities</li><li>Industrial commodities</li></ul>
+      <p class="uncertainty"><strong>What remains uncertain</strong> The excerpt provides no inflation figures or detailed forecasts; producer deflation is a warning, not an observed future outcome.</p>
+      <div class="story-sources"><span>Sources</span> <a class="citation" href="#source-5" aria-label="Source 5: CNBC World">[5]</a></div>
+    </article><article class="story" aria-labelledby="story-5">
+      <div class="story-meta"><span class="story-number">05</span><span class="status new">New</span></div>
+      <h3 id="story-5">Stellantis shares hit post-merger low</h3>
+      <p class="facts">Stellantis shares reached their lowest level since its 2021 merger, according to CNBC. Moody’s recently lowered its bond-rating outlook to negative, warning that continued cash burn in 2027 could strain the balance sheet.</p>
+      
+      <div class="impact"><h4>Why it matters</h4><p>Cash generation and access to financing are important tests of the automaker’s turnaround.</p></div>
+      <ul class="market-tags" aria-label="Affected markets and sectors"><li>European auto equities</li><li>Corporate bonds</li></ul>
+      <p class="uncertainty"><strong>What remains uncertain</strong> The cash-burn warning is conditional; the excerpt does not quantify projected losses or financing needs.</p>
+      <div class="story-sources"><span>Sources</span> <a class="citation" href="#source-8" aria-label="Source 8: CNBC World">[8]</a></div>
+    </article><article class="story" aria-labelledby="story-6">
+      <div class="story-meta"><span class="story-number">06</span><span class="status new">New</span></div>
+      <h3 id="story-6">Samsung agrees $14.5 billion AI-cooling acquisition</h3>
+      <p class="facts">Samsung is acquiring US-based Modexus Solutions for $14.5 billion to expand its AI data-center cooling business. CNBC reports that Samsung shares fell after the deal.</p>
+      
+      <div class="impact"><h4>Why it matters</h4><p>The transaction signals investment in infrastructure supporting AI data centers and could affect competition in cooling equipment.</p></div>
+      <ul class="market-tags" aria-label="Affected markets and sectors"><li>AI infrastructure</li><li>Data-center equipment</li></ul>
+      <p class="uncertainty"><strong>What remains uncertain</strong> The excerpt does not establish when the acquisition will close or its expected financial returns.</p>
+      <div class="story-sources"><span>Sources</span> <a class="citation" href="#source-9" aria-label="Source 9: CNBC World">[9]</a></div>
+    </article><article class="story" aria-labelledby="story-7">
+      <div class="story-meta"><span class="story-number">07</span><span class="status new">New</span></div>
+      <h3 id="story-7">UK–India whisky tariff dispute threatens trade deal</h3>
+      <p class="facts">The Guardian reports that India agreed to release seized alcohol held at customs but has not reduced tariffs on scotch whisky, in a dispute threatening the countries’ trade deal.</p>
+      
+      <div class="impact"><h4>Why it matters</h4><p>Unresolved tariffs could constrain opportunities for UK spirits exporters and delay wider trade benefits.</p></div>
+      <ul class="market-tags" aria-label="Affected markets and sectors"><li>UK spirits equities</li><li>UK–India trade</li></ul>
+      <p class="uncertainty"><strong>What remains uncertain</strong> The dispute’s resolution and implications for the broader agreement remain uncertain.</p>
+      <div class="story-sources"><span>Sources</span> <a class="citation" href="#source-10" aria-label="Source 10: Guardian Business">[10]</a></div>
+    </article><article class="story" aria-labelledby="story-8">
+      <div class="story-meta"><span class="story-number">08</span><span class="status new">New</span></div>
+      <h3 id="story-8">Lululemon exits footwear after sales decline</h3>
+      <p class="facts">Lululemon reported declining sales and announced it is exiting footwear and laying off employees in that segment.</p>
+      
+      <div class="impact"><h4>Why it matters</h4><p>The retreat narrows a product category the company had pursued; its effect on future margins and growth remains to be seen.</p></div>
+      <ul class="market-tags" aria-label="Affected markets and sectors"><li>US-listed consumer equities</li><li>Apparel</li></ul>
+      <p class="uncertainty"><strong>What remains uncertain</strong> The excerpt does not quantify the sales decline, layoffs or exit costs.</p>
+      <div class="story-sources"><span>Sources</span> <a class="citation" href="#source-11" aria-label="Source 11: CNBC World">[11]</a></div>
+    </article>
+        </section>
+        <aside class="sidebar" aria-label="Upcoming events and source references">
+          <section class="sidebar-section" aria-labelledby="upcoming-title"><h2 class="section-heading" id="upcoming-title">What to watch next</h2><ol class="upcoming-list"><li><p class="event-time">December 9, 2026, later in the session</p><h3>Federal Reserve interest-rate decision</h3><div><a class="citation" href="#source-1" aria-label="Source 1: CNBC World">[1]</a></div></li></ol></section>
+          <section class="sidebar-section" aria-labelledby="sources-title"><h2 class="section-heading" id="sources-title">Sources &amp; further reading</h2><ol class="source-list"><li id="source-1"><span class="source-name">CNBC World</span><a class="source-title" href="https://www.cnbc.com/2026/12/09/treasury-yields-bonds-fed.html" target="_blank" rel="noopener noreferrer">Treasury yields edge lower ahead of the Federal Reserve&#39;s interest rate decision<span class="sr-only"> (opens in a new tab)</span></a><span class="source-date"><time datetime="2026-12-09T09:48:57.000Z">09 Dec 2026, 10:48 CET</time></span></li><li id="source-2"><span class="source-name">Guardian Business</span><a class="source-title" href="https://www.theguardian.com/business/2026/dec/09/trump-aide-emailed-fed-officials-interest-rates-natalie-harp" target="_blank" rel="noopener noreferrer">Trump aide ‘emailed Fed officials urging them to cut interest rates’<span class="sr-only"> (opens in a new tab)</span></a><span class="source-date"><time datetime="2026-12-09T09:38:34.000Z">09 Dec 2026, 10:38 CET</time></span></li><li id="source-3"><span class="source-name">Guardian Business</span><a class="source-title" href="https://www.theguardian.com/technology/2026/dec/08/chinese-ceo-accused-of-diverting-ai-chips-to-china" target="_blank" rel="noopener noreferrer">Chinese CEO accused of diverting AI chips to China on behalf of Megaspeed<span class="sr-only"> (opens in a new tab)</span></a><span class="source-date"><time datetime="2026-12-08T20:05:39.000Z">08 Dec 2026, 21:05 CET</time></span></li><li id="source-4"><span class="source-name">Guardian World</span><a class="source-title" href="https://www.theguardian.com/world/2026/dec/09/houthi-strike-kingdom-tower-latest-attack-riyadh-saudi-arabia" target="_blank" rel="noopener noreferrer">Houthis hit Saudi Arabia’s landmark Kingdom Tower in latest attack on Riyadh<span class="sr-only"> (opens in a new tab)</span></a><span class="source-date"><time datetime="2026-12-09T03:08:29.000Z">09 Dec 2026, 04:08 CET</time></span></li><li id="source-5"><span class="source-name">CNBC World</span><a class="source-title" href="https://www.cnbc.com/2026/12/09/china-inflation-consumer-demand-producer-prices-.html" target="_blank" rel="noopener noreferrer">China&#39;s inflation boost is losing steam as economists warn of return to producer deflation next year<span class="sr-only"> (opens in a new tab)</span></a><span class="source-date"><time datetime="2026-12-09T04:59:38.000Z">09 Dec 2026, 05:59 CET</time></span></li><li id="source-6"><span class="source-name">CNBC World</span><a class="source-title" href="https://www.cnbc.com/2026/12/08/trump-natalie-harp-fed-interest-rates.html" target="_blank" rel="noopener noreferrer">Trump aide Natalie Harp emailed Fed board members to demand interest-rate cuts<span class="sr-only"> (opens in a new tab)</span></a><span class="source-date"><time datetime="2026-12-09T03:01:08.000Z">09 Dec 2026, 04:01 CET</time></span></li><li id="source-7"><span class="source-name">CNBC World</span><a class="source-title" href="https://www.cnbc.com/2026/12/09/megaspeed-nvidia-china-spy-chip-diversion.html" target="_blank" rel="noopener noreferrer">Megaspeed executives reportedly linked to China spy agency as U.S. brings chip-diversion charges<span class="sr-only"> (opens in a new tab)</span></a><span class="source-date"><time datetime="2026-12-09T04:12:45.000Z">09 Dec 2026, 05:12 CET</time></span></li><li id="source-8"><span class="source-name">CNBC World</span><a class="source-title" href="https://www.cnbc.com/2026/12/09/stellantis-shares-turnaround-plan.html" target="_blank" rel="noopener noreferrer">Auto giant Stellantis shares hit lowest level since 2021 merger as investors question its comeback<span class="sr-only"> (opens in a new tab)</span></a><span class="source-date"><time datetime="2026-12-09T08:49:21.000Z">09 Dec 2026, 09:49 CET</time></span></li><li id="source-9"><span class="source-name">CNBC World</span><a class="source-title" href="https://www.cnbc.com/2026/12/09/samsung-modexus-data-center-ai-cooling-.html" target="_blank" rel="noopener noreferrer">Samsung shares fall after $14.5 billion Modexus buyout deal to expand AI cooling business<span class="sr-only"> (opens in a new tab)</span></a><span class="source-date"><time datetime="2026-12-09T03:58:35.000Z">09 Dec 2026, 04:58 CET</time></span></li><li id="source-10"><span class="source-name">Guardian Business</span><a class="source-title" href="https://www.theguardian.com/politics/2026/dec/08/john-healey-on-mission-to-resolve-scotch-whisky-tariff-row-on-visit-to-india" target="_blank" rel="noopener noreferrer">John Healey on mission to resolve scotch whisky tariff row on visit to India<span class="sr-only"> (opens in a new tab)</span></a><span class="source-date"><time datetime="2026-12-08T19:54:20.000Z">08 Dec 2026, 20:54 CET</time></span></li><li id="source-11"><span class="source-name">CNBC World</span><a class="source-title" href="https://www.cnbc.com/2026/12/08/lululemon-lulu-q3-2026-earnings.html" target="_blank" rel="noopener noreferrer">Lululemon says it will exit footwear category, reports declining sales<span class="sr-only"> (opens in a new tab)</span></a><span class="source-date"><time datetime="2026-12-08T23:19:51.000Z">09 Dec 2026, 00:19 CET</time></span></li></ol></section>
+        </aside>
+      </div>
+      <section class="coverage" id="coverage" aria-labelledby="coverage-title"><h2 id="coverage-title">Coverage &amp; context</h2><ul class="coverage-notes"><li>BBC World: collection gap from 2026-12-08T17:05:00.101Z to 2026-12-08T22:05:00.061Z.</li><li>BBC World: collection gap from 2026-12-08T22:05:00.061Z to 2026-12-09T10:02:54.824Z.</li><li>BBC Business: collection gap from 2026-12-08T17:05:00.850Z to 2026-12-08T22:05:00.578Z.</li><li>BBC Business: collection gap from 2026-12-08T22:05:00.578Z to 2026-12-09T10:02:55.289Z.</li><li>Guardian World: collection gap from 2026-12-08T17:05:01.417Z to 2026-12-08T22:05:01.103Z.</li><li>Guardian World: collection gap from 2026-12-08T22:05:01.103Z to 2026-12-09T10:02:55.753Z.</li><li>Guardian Business: collection gap from 2026-12-08T17:05:02.062Z to 2026-12-08T22:05:01.654Z.</li><li>Guardian Business: collection gap from 2026-12-08T22:05:01.654Z to 2026-12-09T10:02:56.183Z.</li><li>CNBC World: collection gap from 2026-12-08T17:05:02.754Z to 2026-12-08T22:05:02.271Z.</li><li>CNBC World: collection gap from 2026-12-08T22:05:02.271Z to 2026-12-09T10:02:56.640Z.</li><li>Federal Reserve: collection gap from 2026-12-08T17:05:03.912Z to 2026-12-08T22:05:03.031Z.</li><li>Federal Reserve: collection gap from 2026-12-08T22:05:03.031Z to 2026-12-09T10:02:57.086Z.</li><li>ECB: collection gap from 2026-12-08T17:05:04.384Z to 2026-12-08T22:05:03.454Z.</li><li>ECB: collection gap from 2026-12-08T22:05:03.454Z to 2026-12-09T10:02:57.396Z.</li><li>BEA: collection gap from 2026-12-08T17:05:04.844Z to 2026-12-08T22:05:03.844Z.</li><li>BEA: collection gap from 2026-12-08T22:05:03.844Z to 2026-12-09T10:02:57.646Z.</li><li>Public English-language feeds provide selective coverage, not a complete global news or economic-calendar service.</li><li>Social statements are included only when reported by the news sources; there is no direct X or Truth Social collection.</li></ul><details open><summary>Source collection status · 8 of 8 available</summary><ul class="source-statuses"><li><div><span class="availability available">Available</span><strong>BBC World</strong></div><span>Last successful collection: <time datetime="2026-12-09T10:02:54.824Z">09 Dec 2026, 11:02 CET</time></span></li><li><div><span class="availability available">Available</span><strong>BBC Business</strong></div><span>Last successful collection: <time datetime="2026-12-09T10:02:55.289Z">09 Dec 2026, 11:02 CET</time></span></li><li><div><span class="availability available">Available</span><strong>Guardian World</strong></div><span>Last successful collection: <time datetime="2026-12-09T10:02:55.753Z">09 Dec 2026, 11:02 CET</time></span></li><li><div><span class="availability available">Available</span><strong>Guardian Business</strong></div><span>Last successful collection: <time datetime="2026-12-09T10:02:56.183Z">09 Dec 2026, 11:02 CET</time></span></li><li><div><span class="availability available">Available</span><strong>CNBC World</strong></div><span>Last successful collection: <time datetime="2026-12-09T10:02:56.640Z">09 Dec 2026, 11:02 CET</time></span></li><li><div><span class="availability available">Available</span><strong>Federal Reserve</strong></div><span>Last successful collection: <time datetime="2026-12-09T10:02:57.086Z">09 Dec 2026, 11:02 CET</time></span></li><li><div><span class="availability available">Available</span><strong>ECB</strong></div><span>Last successful collection: <time datetime="2026-12-09T10:02:57.396Z">09 Dec 2026, 11:02 CET</time></span></li><li><div><span class="availability available">Available</span><strong>BEA</strong></div><span>Last successful collection: <time datetime="2026-12-09T10:02:57.646Z">09 Dec 2026, 11:02 CET</time></span></li></ul></details></section>
+      <section class="disclosures" id="disclosures" aria-labelledby="disclosure-title"><h2 id="disclosure-title">Newly disclosed trades</h2><p class="muted">Collected as of <time datetime="2026-12-09T10:03:21.746Z">09 Dec 2026, 11:03 CET</time> · 5 entries selected from 5845 unreported transaction records in the recent filing window.</p><p class="disclosure-warning">Disclosure coverage is incomplete. Source availability and pending documents are shown below.</p><div class="disclosure-grid"><article class="disclosure-item"><div class="disclosure-heading"><span class="status updated">sale</span><span>stock</span></div><h3>Coca-Cola Company (KO)</h3><p class="disclosure-person">Debbie Dingell · House member · Owner: not specified</p><p class="disclosure-amount">$15,001 – $50,000 <span>USD</span></p><p class="muted">disclosed range · Traded 23 Nov 2026 · Filed 02 Dec 2026</p><p class="disclosure-link"><a href="https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035601.pdf" target="_blank" rel="noopener noreferrer">Original disclosure<span class="sr-only"> (opens in a new tab)</span></a></p></article><article class="disclosure-item"><div class="disclosure-heading"><span class="status updated">sale</span><span>stock</span></div><h3>CVS Health Corporation Common Stock (CVS)</h3><p class="disclosure-person">Harriet Hageman · House member · Owner: spouse</p><p class="disclosure-amount">$15,001 – $50,000 <span>USD</span></p><p class="muted">disclosed range · Traded 09 Nov 2026 · Filed 03 Dec 2026</p><p class="disclosure-link"><a href="https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037952.pdf" target="_blank" rel="noopener noreferrer">Original disclosure<span class="sr-only"> (opens in a new tab)</span></a></p></article><article class="disclosure-item"><div class="disclosure-heading"><span class="status new">purchase</span><span>stock</span></div><h3>American Bitcoin Corp. (ABTC)</h3><p class="disclosure-person">Mateen Justin · Director · Owner: reported owners</p><p class="disclosure-amount">≈ $4,038,592.5 <span>USD</span></p><p class="muted">shares × reported price · Traded 02 Dec 2026 · Filed 03 Dec 2026</p><p class="disclosure-flags">2 distinct reporting groups disclosed purchases within seven days</p><p class="disclosure-link"><a href="https://www.sec.gov/Archives/edgar/data/1712500/0001193125-26-485881.txt" target="_blank" rel="noopener noreferrer">Original disclosure<span class="sr-only"> (opens in a new tab)</span></a></p></article><article class="disclosure-item"><div class="disclosure-heading"><span class="status new">purchase</span><span>stock</span></div><h3>Chiron Real Estate Inc. (XRN)</h3><p class="disclosure-person">Fitzgerald Charles · Director · Owner: reported owners</p><p class="disclosure-amount">≈ $1,003,016.6 <span>USD</span></p><p class="muted">shares × reported price · Traded 02 Dec 2026 · Filed 04 Dec 2026</p><p class="disclosure-flags">3 distinct reporting groups disclosed purchases within seven days</p><p class="disclosure-link"><a href="https://www.sec.gov/Archives/edgar/data/1337373/0001628280-26-077486.txt" target="_blank" rel="noopener noreferrer">Original disclosure<span class="sr-only"> (opens in a new tab)</span></a></p></article><article class="disclosure-item"><div class="disclosure-heading"><span class="status new">purchase</span><span>stock</span></div><h3>URSB Bancorp, Inc. (URSB)</h3><p class="disclosure-person">Totten Kenneth R. · President &amp; CEO · Owner: reported owners</p><p class="disclosure-amount">≈ $321,068.21 <span>USD</span></p><p class="muted">shares × reported price · Traded 02 Dec 2026 · Filed 03 Dec 2026</p><p class="disclosure-flags">2 distinct reporting groups disclosed purchases within seven days</p><p class="disclosure-link"><a href="https://www.sec.gov/Archives/edgar/data/2084261/0001437749-26-038812.txt" target="_blank" rel="noopener noreferrer">Original disclosure<span class="sr-only"> (opens in a new tab)</span></a></p></article></div><details class="disclosure-coverage"><summary>Disclosure source coverage</summary><ul><li><strong>US House</strong> · available · Index through 09 Dec 2026<p>Filings found: 12 · Parsed: 12 · Pending: 0 · Needs review: 0 · Transaction records: 97</p></li><li><strong>Company officers and directors</strong> · delayed · Index through 04 Dec 2026<p>Filings found: 3074 · Parsed: 3074 · Pending: 0 · Needs review: 0 · Transaction records: 6919</p><p>SEC index is published only through 2026-12-04</p></li><li><strong>US Senate</strong> · unavailable<p>Filings found: 0 · Parsed: 0 · Pending: 0 · Needs review: 0 · Transaction records: 0</p><p>HTTP 403 from efdsearch.senate.gov</p></li></ul></details><ul class="disclosure-notes"><li>Congressional trade disclosures may arrive weeks after a trade; SEC Form 4 is generally due within two business days.</li><li>Reported amounts may be ranges or calculated from reported shares and prices. Transactions do not establish intent or predict future returns.</li><li>Company coverage includes officers and directors reporting on SEC Form 4, across all issuers in the accessible daily indexes.</li></ul></section>
+    </main>
+    <footer class="report-footer"><span>Finsum · 2026-12-09_11-02-54_manual_mxfymgmq · All display times Europe/Berlin</span><span>Estimated AI cost: $0.0601 USD</span></footer>
+  </div>
+</body>
+</html>

@@ -1,0 +1,210 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+  <title>Afternoon briefing · Wednesday, 9 December 2026 · Finsum</title>
+  <style>
+    :root { color-scheme: light; --ink:#18342f; --muted:#596a65; --paper:#f2f3ee; --line:#d9e0d7; --green:#225448; --gold:#986519; }
+    * { box-sizing:border-box; }
+    html { scroll-behavior:smooth; }
+    body { margin:0; background:var(--paper); color:var(--ink); font:16px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif; }
+    a { color:#225448; text-decoration-thickness:1px; text-underline-offset:3px; overflow-wrap:anywhere; }
+    a:hover { color:#103e30; }
+    a:focus-visible, summary:focus-visible { outline:3px solid #aa7626; outline-offset:4px; }
+    h1,h2,h3,h4,p { margin:0; }
+    h1,h2,h3 { line-height:1.22; text-wrap:balance; }
+    h1,h3 { font-family:Georgia,"Times New Roman",serif; font-weight:500; }
+    h1 { font-size:clamp(2.3rem,5vw,3.75rem); letter-spacing:-.045em; margin:12px 0 14px; }
+    h2 { font-size:.78rem; font-weight:750; letter-spacing:.12em; text-transform:uppercase; }
+    h3 { font-size:1.65rem; letter-spacing:-.025em; }
+    h4 { font-size:.8rem; font-weight:750; letter-spacing:.03em; margin-bottom:4px; }
+    .page { max-width:1160px; margin:0 auto; padding:0 36px 36px; }
+    .masthead { border-bottom:2px solid var(--ink); display:flex; align-items:center; justify-content:space-between; gap:24px; padding:26px 0 20px; }
+    .brand { font-size:1.25rem; letter-spacing:.2em; font-weight:850; }
+    .brand-note { font-size:.74rem; letter-spacing:.07em; text-transform:uppercase; color:var(--muted); text-align:right; }
+    .hero { padding:38px 0 28px; }
+    .eyebrow { color:var(--muted); font-size:.8rem; font-weight:650; }
+    .hero-deck { max-width:810px; font-size:1.13rem; line-height:1.65; white-space:pre-line; }
+    .overview-sources { margin-top:10px; font-size:.75rem; color:var(--muted); display:flex; align-items:center; gap:7px; flex-wrap:wrap; }
+    .report-meta { margin-top:22px; display:flex; flex-wrap:wrap; gap:6px 24px; color:var(--muted); font-size:.77rem; }
+    .report-meta strong { color:var(--ink); font-weight:650; }
+    .demo-notice,.coverage-notice { border:1px solid #dab773; background:#fff3d8; padding:13px 18px; margin:20px 0 0; font-size:.85rem; border-radius:5px; }
+    .coverage-notice { background:#fbf5e8; margin:0 0 24px; }
+    .layout { display:grid; grid-template-columns:minmax(0,1fr) 300px; gap:36px; align-items:start; }
+    .section-heading { padding:16px 0; border-top:1px solid var(--line); }
+    .story { background:#fff; border:1px solid var(--line); border-radius:7px; padding:28px 30px 24px; margin-bottom:18px; overflow-wrap:anywhere; }
+    .story-meta { display:flex; align-items:center; gap:14px; margin-bottom:13px; }
+    .story-number { font:500 1.22rem Georgia,serif; color:#76837b; }
+    .status { font-size:.63rem; letter-spacing:.08em; text-transform:uppercase; font-weight:750; border-radius:3px; padding:3px 8px; }
+    .status.new { color:#285248; background:#eaf2ed; }
+    .status.updated { color:#80530f; background:#faf0da; }
+    .facts { margin-top:16px; white-space:pre-line; }
+    .impact { border-left:3px solid #90af9d; padding:1px 0 1px 16px; margin-top:22px; }
+    .impact p { font-size:.94rem; white-space:pre-line; }
+    .market-tags { list-style:none; display:flex; flex-wrap:wrap; gap:6px; padding:0; margin:18px 0 0; }
+    .market-tags li { font-size:.7rem; color:#50625a; border:1px solid #dfe5df; border-radius:3px; padding:2px 8px; }
+    .uncertainty { color:var(--muted); font-size:.82rem; margin-top:18px; white-space:pre-line; }
+    .uncertainty strong { display:block; color:#475d53; font-size:.73rem; margin-bottom:4px; }
+    .story-sources { border-top:1px solid #e8ece6; padding-top:14px; margin-top:20px; font-size:.75rem; display:flex; align-items:center; gap:7px; flex-wrap:wrap; }
+    .story-sources>span:first-child { margin-right:3px; color:var(--muted); }
+    .citation { font-weight:650; text-decoration:none; padding:2px; }
+    .citation:hover { text-decoration:underline; }
+    .source-unavailable { color:#89571b; font-size:.75rem; }
+    .reported-statement { background:#f6f5ef; padding:13px 15px; margin-top:18px; border-radius:4px; font-size:.78rem; }
+    .reported-statement strong { display:block; font-size:.74rem; margin-bottom:3px; }
+    .reported-statement p { color:var(--muted); }
+    .sidebar-section { margin-bottom:30px; }
+    .upcoming-list { list-style:none; margin:0; padding:0; }
+    .upcoming-list li { margin-bottom:20px; padding-bottom:20px; border-bottom:1px solid var(--line); }
+    .event-time { color:var(--muted); font-size:.74rem; font-weight:650; margin-bottom:6px; }
+    .upcoming-list h3 { font-size:1.17rem; margin-bottom:8px; line-height:1.35; }
+    .source-list { margin:0; padding-left:22px; font-size:.79rem; }
+    .source-list li { padding:0 0 20px 3px; scroll-margin-top:20px; overflow-wrap:anywhere; }
+    .source-list li::marker { font-weight:700; color:var(--green); }
+    .source-list li:target { background:#fff3d8; border-radius:3px; }
+    .source-name { display:block; text-transform:uppercase; letter-spacing:.04em; font-size:.64rem; font-weight:750; margin-bottom:4px; }
+    .source-title { display:block; line-height:1.5; }
+    .source-date { display:block; color:var(--muted); font-size:.67rem; margin-top:5px; }
+    .muted { color:var(--muted); font-size:.81rem; }
+    .quiet { border:1px solid var(--line); border-radius:7px; background:white; padding:32px; margin-bottom:24px; }
+    .quiet h3 { margin-bottom:12px; }
+    .quiet p { color:var(--muted); font-size:.92rem; }
+    .disclosures { margin:28px 0; padding-top:24px; border-top:1px solid var(--ink); }
+    .disclosures>h2 { margin-bottom:10px; }
+    .disclosure-grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:16px; margin:18px 0; }
+    .disclosure-item { padding:22px; background:white; border:1px solid var(--line); border-radius:7px; overflow-wrap:anywhere; }
+    .disclosure-item h3 { font-size:1.3rem; margin:10px 0; }
+    .disclosure-heading { display:flex; align-items:center; gap:10px; font-size:.75rem; color:var(--muted); }
+    .disclosure-person,.disclosure-link,.disclosure-flags { font-size:.78rem; margin-top:9px; }
+    .disclosure-amount { font-size:1.3rem; margin:12px 0 4px; }
+    .disclosure-amount>span { font-size:.7rem; color:var(--muted); }
+    .disclosure-warning { margin-top:12px; padding:12px 16px; background:#fbf5e8; border:1px solid #dab773; border-radius:5px; font-size:.83rem; }
+    .disclosure-coverage ul,.disclosure-notes { padding-left:20px; font-size:.78rem; color:var(--muted); }
+    .disclosure-coverage li { margin:12px 0; }
+    .disclosure-notes { margin-top:14px; }
+    @media(max-width:580px) { .disclosure-grid { grid-template-columns:1fr; } }
+    .coverage { margin-top:24px; border-top:1px solid var(--ink); padding-top:22px; scroll-margin-top:20px; }
+    .coverage>h2 { margin-bottom:15px; }
+    .coverage-notes { padding-left:20px; margin:0 0 20px; font-size:.83rem; color:var(--muted); }
+    .coverage-notes li { margin-bottom:6px; }
+    details { border:1px solid var(--line); border-radius:5px; padding:13px 18px; }
+    summary { cursor:pointer; font-size:.8rem; font-weight:650; }
+    .source-statuses { list-style:none; margin:18px 0 0; padding:0; display:grid; grid-template-columns:1fr 1fr; gap:16px 28px; }
+    .source-statuses li { font-size:.73rem; overflow-wrap:anywhere; }
+    .source-statuses li>div { display:flex; flex-wrap:wrap; gap:8px; align-items:center; }
+    .source-statuses li>span,.source-statuses li>p { display:block; color:var(--muted); margin-top:5px; }
+    .availability { font-size:.6rem; text-transform:uppercase; font-weight:700; letter-spacing:.03em; }
+    .available { color:#31714f; }
+    .unavailable { color:#97601b; }
+    .report-footer { display:flex; flex-wrap:wrap; justify-content:space-between; gap:8px 24px; color:var(--muted); font-size:.68rem; padding-top:25px; }
+    .sr-only { position:absolute; width:1px; height:1px; padding:0; margin:-1px; overflow:hidden; clip:rect(0,0,0,0); white-space:nowrap; border:0; }
+    @media(max-width:900px) { .layout { grid-template-columns:minmax(0,1fr); gap:12px; } .sidebar { display:grid; grid-template-columns:1fr 1fr; gap:28px; } }
+    @media(max-width:580px) { .page { padding:0 18px 26px; } .masthead { gap:12px; padding-top:20px; } .brand-note { font-size:.6rem; max-width:135px; } .hero { padding-top:26px; } .hero-deck { font-size:1rem; } .story { padding:23px 20px 20px; } .story h3 { font-size:1.45rem; } .sidebar,.source-statuses { grid-template-columns:1fr; } .sidebar { gap:0; } .report-meta { display:block; } .report-meta>span { display:block; margin-top:6px; } }
+    @media print { body { background:white; font-size:10pt; } .page { max-width:none; padding:0; } .layout { display:block; } .sidebar { display:block; } .story { break-inside:avoid; border-radius:0; padding:18px 20px; } .story h3 { font-size:17pt; } a { color:inherit; } h1 { font-size:30pt; } .hero { padding-top:20px; } .source-list { columns:2; column-gap:28px; } .source-list li { break-inside:avoid; } details:not([open])>.source-statuses { display:none; } .demo-notice,.coverage-notice { print-color-adjust:exact; } }
+  </style>
+</head>
+<body>
+  <div class="page">
+    <header class="masthead"><div class="brand">FINSUM</div><p class="brand-note">Global developments<br>US &amp; European equities</p></header>
+    
+    <main>
+      <section class="hero" aria-labelledby="report-title">
+        <p class="eyebrow">Wednesday, 9 December 2026 · Europe/Berlin</p>
+        <h1 id="report-title">Afternoon briefing</h1>
+        <p class="hero-deck">European trade policy and French bond volatility are in focus, while Volkswagen and Spotify pursue workforce reductions. Melrose has received a private-equity takeover proposal, and Iran has ordered a fuel-conservation shutdown.</p>
+        <div class="overview-sources"><span>Overview sources</span> <a class="citation" href="#source-1" aria-label="Source 1: Guardian Business">[1]</a> <a class="citation" href="#source-2" aria-label="Source 2: CNBC World">[2]</a> <a class="citation" href="#source-3" aria-label="Source 3: Guardian Business">[3]</a> <a class="citation" href="#source-4" aria-label="Source 4: Guardian Business">[4]</a> <a class="citation" href="#source-5" aria-label="Source 5: Guardian World">[5]</a> <a class="citation" href="#source-6" aria-label="Source 6: CNBC World">[6]</a></div>
+        <div class="report-meta"><span><strong>Generated</strong> <time datetime="2026-12-09T15:01:01.087Z">09 Dec 2026, 16:01 CET</time></span><span><strong>Coverage</strong> <time datetime="2026-12-09T10:02:58.624Z">09 Dec 2026, 11:02 CET</time> – <time datetime="2026-12-09T15:00:38.693Z">09 Dec 2026, 16:00 CET</time></span></div>
+      </section>
+      <aside class="coverage-notice" role="note"><strong>Coverage is incomplete.</strong> <a href="#coverage">Read the coverage notes</a>.</aside>
+      <div class="layout">
+        <section class="developments" aria-labelledby="developments-title">
+          <h2 class="section-heading" id="developments-title">Material developments</h2>
+          <article class="story" aria-labelledby="story-1">
+      <div class="story-meta"><span class="story-number">01</span><span class="status new">New</span></div>
+      <h3 id="story-1">EU proposes faster trade-war defenses</h3>
+      <p class="facts">The European Commission unveiled proposals for rapid-action trade defenses, including a mechanism to restrict access to European markets. The proposed tools include tariffs, quotas, investment restrictions and exclusion of foreign companies from European public contracts.</p>
+      
+      <div class="impact"><h4>Why it matters</h4><p>If adopted and deployed, the measures could change market access and supply-chain costs for companies trading with or investing in Europe.</p></div>
+      <ul class="market-tags" aria-label="Affected markets and sectors"><li>European equities</li><li>International trade</li><li>Supply chains</li></ul>
+      <p class="uncertainty"><strong>What remains uncertain</strong> These are proposals, not enacted restrictions; their adoption and use remain uncertain.</p>
+      <div class="story-sources"><span>Sources</span> <a class="citation" href="#source-1" aria-label="Source 1: Guardian Business">[1]</a></div>
+    </article><article class="story" aria-labelledby="story-2">
+      <div class="story-meta"><span class="story-number">02</span><span class="status updated">Updated</span></div>
+      <h3 id="story-2">Volkswagen offers early-departure bonus</h3>
+      <p class="facts">Volkswagen is offering a €50,000 bonus to workers who agree to leave early. The Guardian reports that the restructuring aims to save more than €3 billion and will involve 100,000 job cuts by 2030; CNBC says the German cost-cutting push comes amid Chinese competition and high production and energy costs.</p>
+      
+      <div class="impact"><h4>Why it matters</h4><p>The offer adds detail to Volkswagen&#39;s restructuring. Savings could support longer-term profitability, though departure payments are a near-term cost.</p></div>
+      <ul class="market-tags" aria-label="Affected markets and sectors"><li>Volkswagen</li><li>European autos</li></ul>
+      <p class="uncertainty"><strong>What remains uncertain</strong> The number of workers who will accept the offer and the timing and realization of savings are not specified.</p>
+      <div class="story-sources"><span>Sources</span> <a class="citation" href="#source-3" aria-label="Source 3: Guardian Business">[3]</a> <a class="citation" href="#source-7" aria-label="Source 7: CNBC World">[7]</a></div>
+    </article><article class="story" aria-labelledby="story-3">
+      <div class="story-meta"><span class="story-number">03</span><span class="status new">New</span></div>
+      <h3 id="story-3">French bond yields swing amid political uncertainty</h3>
+      <p class="facts">French bond yields swung as David Lisnard gained in 2027 election polls and investors watched the budget debate and no-confidence risk, CNBC reports.</p>
+      
+      <div class="impact"><h4>Why it matters</h4><p>Sustained changes in sovereign borrowing costs could affect valuations and financing conditions for French companies and banks.</p></div>
+      <ul class="market-tags" aria-label="Affected markets and sectors"><li>French government bonds</li><li>French equities</li><li>European banks</li></ul>
+      <p class="uncertainty"><strong>What remains uncertain</strong> The excerpt gives no yield levels or direction and does not establish a specific cause for the swings.</p>
+      <div class="story-sources"><span>Sources</span> <a class="citation" href="#source-2" aria-label="Source 2: CNBC World">[2]</a></div>
+    </article><article class="story" aria-labelledby="story-4">
+      <div class="story-meta"><span class="story-number">04</span><span class="status new">New</span></div>
+      <h3 id="story-4">Spotify cuts 400 jobs</h3>
+      <p class="facts">Spotify said it is cutting about 400 jobs, or 5% of its workforce. It also proposed changes in some countries that could affect about 250 roles in 2027.</p>
+      
+      <div class="impact"><h4>Why it matters</h4><p>Lower staffing costs could support margins, depending on restructuring expenses and the effect on operations.</p></div>
+      <ul class="market-tags" aria-label="Affected markets and sectors"><li>Spotify</li><li>US-listed technology equities</li></ul>
+      <p class="uncertainty"><strong>What remains uncertain</strong> The proposed 2027 changes are not completed cuts; financial savings and restructuring costs are not provided.</p>
+      <div class="story-sources"><span>Sources</span> <a class="citation" href="#source-4" aria-label="Source 4: Guardian Business">[4]</a></div>
+    </article><article class="story" aria-labelledby="story-5">
+      <div class="story-meta"><span class="story-number">05</span><span class="status new">New</span></div>
+      <h3 id="story-5">Melrose receives £8.8 billion takeover proposal</h3>
+      <p class="facts">Melrose, the company behind GKN Aerospace, received a proposed £8.8 billion offer from Advent and Bain. The Guardian reports that Melrose shares jumped and that the board is in discussions with the consortium, which has been given access to confirmatory due diligence.</p>
+      
+      <div class="impact"><h4>Why it matters</h4><p>A completed deal could remove an aerospace business from the UK public market and crystallize value for shareholders.</p></div>
+      <ul class="market-tags" aria-label="Affected markets and sectors"><li>Melrose</li><li>UK equities</li><li>Aerospace</li></ul>
+      <p class="uncertainty"><strong>What remains uncertain</strong> The proposal is not a completed acquisition; due diligence and discussions are ongoing.</p>
+      <div class="story-sources"><span>Sources</span> <a class="citation" href="#source-5" aria-label="Source 5: Guardian World">[5]</a> <a class="citation" href="#source-8" aria-label="Source 8: Guardian Business">[8]</a></div>
+    </article><article class="story" aria-labelledby="story-6">
+      <div class="story-meta"><span class="story-number">06</span><span class="status new">New</span></div>
+      <h3 id="story-6">Iran orders shutdown to conserve fuel</h3>
+      <p class="facts">Iran ordered a nationwide shutdown to conserve fuel and contain a flu surge as war damage strained gas supplies. The Guardian reports that government offices and businesses were temporarily closed.</p>
+      
+      <div class="impact"><h4>Why it matters</h4><p>Further regional energy disruption could affect energy costs and inflation-sensitive earnings in US and European markets.</p></div>
+      <ul class="market-tags" aria-label="Affected markets and sectors"><li>Energy</li><li>US equities</li><li>European equities</li></ul>
+      <p class="uncertainty"><strong>What remains uncertain</strong> The supplied reports do not establish an immediate effect on global energy supply or prices.</p>
+      <div class="story-sources"><span>Sources</span> <a class="citation" href="#source-6" aria-label="Source 6: CNBC World">[6]</a> <a class="citation" href="#source-9" aria-label="Source 9: Guardian Business">[9]</a></div>
+    </article><article class="story" aria-labelledby="story-7">
+      <div class="story-meta"><span class="story-number">07</span><span class="status new">New</span></div>
+      <h3 id="story-7">Berkeley&#39;s average home selling price falls</h3>
+      <p class="facts">Berkeley said its average selling price in London and south-east England was £473,000 in the six months to 31 October, down from £570,000 in the same period a year earlier.</p>
+      
+      <div class="impact"><h4>Why it matters</h4><p>Lower average selling prices could affect revenue per home, although the effect on earnings also depends on sales volumes, costs and the mix of homes sold.</p></div>
+      <ul class="market-tags" aria-label="Affected markets and sectors"><li>Berkeley</li><li>UK housebuilders</li></ul>
+      <p class="uncertainty"><strong>What remains uncertain</strong> The excerpt does not identify how much of the change reflects the mix of homes rather than like-for-like price movements.</p>
+      <div class="story-sources"><span>Sources</span> <a class="citation" href="#source-10" aria-label="Source 10: Guardian Business">[10]</a></div>
+    </article><article class="story" aria-labelledby="story-8">
+      <div class="story-meta"><span class="story-number">08</span><span class="status new">New</span></div>
+      <h3 id="story-8">Rivian outlines autonomous-driving plans</h3>
+      <p class="facts">Rivian is releasing a hands-free, point-to-point driving system and showed a driverless rideshare vehicle design that it expects to deploy with Uber in 2028, CNBC reports.</p>
+      
+      <div class="impact"><h4>Why it matters</h4><p>The initiatives could affect Rivian&#39;s competitive position and create a future business opportunity if deployment succeeds.</p></div>
+      <ul class="market-tags" aria-label="Affected markets and sectors"><li>Rivian</li><li>Uber</li><li>US electric vehicles</li></ul>
+      <p class="uncertainty"><strong>What remains uncertain</strong> The rideshare deployment is planned, not completed; the excerpt provides no financial projections.</p>
+      <div class="story-sources"><span>Sources</span> <a class="citation" href="#source-11" aria-label="Source 11: CNBC World">[11]</a></div>
+    </article>
+        </section>
+        <aside class="sidebar" aria-label="Upcoming events and source references">
+          <section class="sidebar-section" aria-labelledby="upcoming-title"><h2 class="section-heading" id="upcoming-title">What to watch next</h2><p class="muted">No upcoming events were confirmed by the collected sources. This is not a complete economic calendar.</p></section>
+          <section class="sidebar-section" aria-labelledby="sources-title"><h2 class="section-heading" id="sources-title">Sources &amp; further reading</h2><ol class="source-list"><li id="source-1"><span class="source-name">Guardian Business</span><a class="source-title" href="https://www.theguardian.com/business/2026/dec/09/european-commission-reveals-rapid-action-trade-war-tools-including-kill-switch" target="_blank" rel="noopener noreferrer">European Commission reveals rapid-action trade war tools including ‘kill switch’<span class="sr-only"> (opens in a new tab)</span></a><span class="source-date"><time datetime="2026-12-09T14:30:21.000Z">09 Dec 2026, 15:30 CET</time></span></li><li id="source-2"><span class="source-name">CNBC World</span><a class="source-title" href="https://www.cnbc.com/2026/12/09/france-bonds-lisnard-election-budget.html" target="_blank" rel="noopener noreferrer">Turbulence returns to French bond markets amid political uncertainty and crunch budget debate<span class="sr-only"> (opens in a new tab)</span></a><span class="source-date"><time datetime="2026-12-09T11:39:59.000Z">09 Dec 2026, 12:39 CET</time></span></li><li id="source-3"><span class="source-name">Guardian Business</span><a class="source-title" href="https://www.theguardian.com/business/2026/dec/09/volkswagen-sprint-bonus-redundancy-job-losses-germany-china" target="_blank" rel="noopener noreferrer">VW offers staff €50,000 ‘sprint bonus’ to leave as it struggles to compete with China<span class="sr-only"> (opens in a new tab)</span></a><span class="source-date"><time datetime="2026-12-09T13:47:14.000Z">09 Dec 2026, 14:47 CET</time></span></li><li id="source-4"><span class="source-name">Guardian Business</span><a class="source-title" href="https://www.theguardian.com/technology/2026/dec/09/spotify-layoffs-ai-piracy" target="_blank" rel="noopener noreferrer">Spotify cuts hundreds of jobs as it reshapes operations amid AI push<span class="sr-only"> (opens in a new tab)</span></a><span class="source-date"><time datetime="2026-12-09T14:30:17.000Z">09 Dec 2026, 15:30 CET</time></span></li><li id="source-5"><span class="source-name">Guardian World</span><a class="source-title" href="https://www.theguardian.com/business/2026/dec/09/uk-takeover-firm-melrose-receives-buyout-bid" target="_blank" rel="noopener noreferrer">UK ‘robber baron’ takeover firm Melrose receives its own £8.8bn buyout bid<span class="sr-only"> (opens in a new tab)</span></a><span class="source-date"><time datetime="2026-12-09T13:50:44.000Z">09 Dec 2026, 14:50 CET</time></span></li><li id="source-6"><span class="source-name">CNBC World</span><a class="source-title" href="https://www.cnbc.com/2026/12/09/iran-shutdown-flu-fuel-shortage.html" target="_blank" rel="noopener noreferrer">Iran orders nationwide shutdown amid flu surge and fuel shortages<span class="sr-only"> (opens in a new tab)</span></a><span class="source-date"><time datetime="2026-12-09T14:06:17.000Z">09 Dec 2026, 15:06 CET</time></span></li><li id="source-7"><span class="source-name">CNBC World</span><a class="source-title" href="https://www.cnbc.com/2026/12/09/volkswagen-vw-autos-bonus-job-cuts.html" target="_blank" rel="noopener noreferrer">Volkswagen offers ‘sprint’ bonus of around $54,000 to speed up voluntary job cuts<span class="sr-only"> (opens in a new tab)</span></a><span class="source-date"><time datetime="2026-12-09T10:27:38.000Z">09 Dec 2026, 11:27 CET</time></span></li><li id="source-8"><span class="source-name">Guardian Business</span><a class="source-title" href="https://www.theguardian.com/business/live/2026/dec/09/spotify-cut-400-jobs-asian-markets-slide-worries-nvidia-ai-boom-jcb-federal-reserve-rate-hike-live-updates" target="_blank" rel="noopener noreferrer">Melrose shares jump after FTSE 100 aerospace group receives £8.8bn private equity takeover offer - business live<span class="sr-only"> (opens in a new tab)</span></a><span class="source-date"><time datetime="2026-12-09T14:35:41.000Z">09 Dec 2026, 15:35 CET</time></span></li><li id="source-9"><span class="source-name">Guardian Business</span><a class="source-title" href="https://www.theguardian.com/world/2026/dec/09/iran-shuts-government-offices-businesses-to-conserve-fuel-as-us-israel-war-strains-energy-supplies" target="_blank" rel="noopener noreferrer">Iran shuts government offices and businesses to save fuel as war strains energy supplies<span class="sr-only"> (opens in a new tab)</span></a><span class="source-date"><time datetime="2026-12-09T12:32:30.000Z">09 Dec 2026, 13:32 CET</time></span></li><li id="source-10"><span class="source-name">Guardian Business</span><a class="source-title" href="https://www.theguardian.com/business/2026/dec/09/selling-price-builder-berkeley-london-homes-slumps" target="_blank" rel="noopener noreferrer">Selling price of builder Berkeley’s London homes falls by almost £100,000<span class="sr-only"> (opens in a new tab)</span></a><span class="source-date"><time datetime="2026-12-09T12:41:18.000Z">09 Dec 2026, 13:41 CET</time></span></li><li id="source-11"><span class="source-name">CNBC World</span><a class="source-title" href="https://www.cnbc.com/2026/12/09/rivian-autonomy-ai-day.html" target="_blank" rel="noopener noreferrer">Rivian releasing new hands-free, point-to-point driving system to better compete against Tesla<span class="sr-only"> (opens in a new tab)</span></a><span class="source-date"><time datetime="2026-12-09T14:14:55.000Z">09 Dec 2026, 15:14 CET</time></span></li></ol></section>
+        </aside>
+      </div>
+      <section class="coverage" id="coverage" aria-labelledby="coverage-title"><h2 id="coverage-title">Coverage &amp; context</h2><ul class="coverage-notes"><li>BBC World: collection gap from 2026-12-09T10:05:00.070Z to 2026-12-09T12:05:00.133Z.</li><li>BBC Business: collection gap from 2026-12-09T10:05:00.504Z to 2026-12-09T12:05:00.773Z.</li><li>Guardian World: collection gap from 2026-12-09T10:05:01.051Z to 2026-12-09T12:05:01.483Z.</li><li>Guardian Business: collection gap from 2026-12-09T10:05:01.502Z to 2026-12-09T12:05:02.011Z.</li><li>CNBC World: collection gap from 2026-12-09T10:05:01.953Z to 2026-12-09T12:05:02.565Z.</li><li>Federal Reserve: collection gap from 2026-12-09T10:05:02.463Z to 2026-12-09T12:05:03.192Z.</li><li>ECB: collection gap from 2026-12-09T10:05:02.747Z to 2026-12-09T12:05:03.660Z.</li><li>BEA: collection gap from 2026-12-09T10:05:03.031Z to 2026-12-09T12:05:03.943Z.</li><li>Public English-language feeds provide selective coverage, not a complete global news or economic-calendar service.</li><li>Social statements are included only when reported by the news sources; there is no direct X or Truth Social collection.</li></ul><details open><summary>Source collection status · 8 of 8 available</summary><ul class="source-statuses"><li><div><span class="availability available">Available</span><strong>BBC World</strong></div><span>Last successful collection: <time datetime="2026-12-09T15:00:33.323Z">09 Dec 2026, 16:00 CET</time></span></li><li><div><span class="availability available">Available</span><strong>BBC Business</strong></div><span>Last successful collection: <time datetime="2026-12-09T15:00:33.810Z">09 Dec 2026, 16:00 CET</time></span></li><li><div><span class="availability available">Available</span><strong>Guardian World</strong></div><span>Last successful collection: <time datetime="2026-12-09T15:00:34.281Z">09 Dec 2026, 16:00 CET</time></span></li><li><div><span class="availability available">Available</span><strong>Guardian Business</strong></div><span>Last successful collection: <time datetime="2026-12-09T15:00:34.864Z">09 Dec 2026, 16:00 CET</time></span></li><li><div><span class="availability available">Available</span><strong>CNBC World</strong></div><span>Last successful collection: <time datetime="2026-12-09T15:00:35.656Z">09 Dec 2026, 16:00 CET</time></span></li><li><div><span class="availability available">Available</span><strong>Federal Reserve</strong></div><span>Last successful collection: <time datetime="2026-12-09T15:00:36.435Z">09 Dec 2026, 16:00 CET</time></span></li><li><div><span class="availability available">Available</span><strong>ECB</strong></div><span>Last successful collection: <time datetime="2026-12-09T15:00:36.825Z">09 Dec 2026, 16:00 CET</time></span></li><li><div><span class="availability available">Available</span><strong>BEA</strong></div><span>Last successful collection: <time datetime="2026-12-09T15:00:37.691Z">09 Dec 2026, 16:00 CET</time></span></li></ul></details></section>
+      <section class="disclosures" id="disclosures" aria-labelledby="disclosure-title"><h2 id="disclosure-title">Newly disclosed trades</h2><p class="muted">Collected as of <time datetime="2026-12-09T15:01:01.099Z">09 Dec 2026, 16:01 CET</time> · 5 entries selected from 5840 unreported transaction records in the recent filing window.</p><p class="disclosure-warning">Disclosure coverage is incomplete. Source availability and pending documents are shown below.</p><div class="disclosure-grid"><article class="disclosure-item"><div class="disclosure-heading"><span class="status new">purchase</span><span>stock</span></div><h3>Pepsico, Inc. (PEP)</h3><p class="disclosure-person">Harriet Hageman · House member · Owner: spouse</p><p class="disclosure-amount">$15,001 – $50,000 <span>USD</span></p><p class="muted">disclosed range · Traded 09 Nov 2026 · Filed 03 Dec 2026</p><p class="disclosure-link"><a href="https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037952.pdf" target="_blank" rel="noopener noreferrer">Original disclosure<span class="sr-only"> (opens in a new tab)</span></a></p></article><article class="disclosure-item"><div class="disclosure-heading"><span class="status updated">sale</span><span>stock</span></div><h3>Chevron Corporation Common Stock (CVX)</h3><p class="disclosure-person">Carol Devine Miller · House member · Owner: spouse</p><p class="disclosure-amount">$15,001 – $50,000 <span>USD</span></p><p class="muted">disclosed range · Traded 02 Nov 2026 · Filed 07 Dec 2026</p><p class="disclosure-link"><a href="https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037987.pdf" target="_blank" rel="noopener noreferrer">Original disclosure<span class="sr-only"> (opens in a new tab)</span></a></p></article><article class="disclosure-item"><div class="disclosure-heading"><span class="status new">purchase</span><span>stock</span></div><h3>Chiron Real Estate Inc. (XRN)</h3><p class="disclosure-person">Fitzgerald Charles · Director · Owner: reported owners</p><p class="disclosure-amount">≈ $299,208.75 <span>USD</span></p><p class="muted">shares × reported price · Traded 03 Dec 2026 · Filed 04 Dec 2026</p><p class="disclosure-flags">3 distinct reporting groups disclosed purchases within seven days</p><p class="disclosure-link"><a href="https://www.sec.gov/Archives/edgar/data/1337373/0001628280-26-077486.txt" target="_blank" rel="noopener noreferrer">Original disclosure<span class="sr-only"> (opens in a new tab)</span></a></p></article><article class="disclosure-item"><div class="disclosure-heading"><span class="status new">purchase</span><span>stock</span></div><h3>American Bitcoin Corp. (ABTC)</h3><p class="disclosure-person">Busch Richard · Director · Owner: reported owners</p><p class="disclosure-amount">≈ $269,082 <span>USD</span></p><p class="muted">shares × reported price · Traded 02 Dec 2026 · Filed 03 Dec 2026</p><p class="disclosure-flags">2 distinct reporting groups disclosed purchases within seven days</p><p class="disclosure-link"><a href="https://www.sec.gov/Archives/edgar/data/1755953/0001193125-26-487358.txt" target="_blank" rel="noopener noreferrer">Original disclosure<span class="sr-only"> (opens in a new tab)</span></a></p></article><article class="disclosure-item"><div class="disclosure-heading"><span class="status new">purchase</span><span>stock</span></div><h3>Community West Bancshares (CWBC)</h3><p class="disclosure-person">GILL JAGROOP · Director · Owner: reported owners</p><p class="disclosure-amount">≈ $155,675 <span>USD</span></p><p class="muted">shares × reported price · Traded 02 Dec 2026 · Filed 02 Dec 2026</p><p class="disclosure-flags">2 distinct reporting groups disclosed purchases within seven days</p><p class="disclosure-link"><a href="https://www.sec.gov/Archives/edgar/data/1127371/0001628280-26-076658.txt" target="_blank" rel="noopener noreferrer">Original disclosure<span class="sr-only"> (opens in a new tab)</span></a></p></article></div><details class="disclosure-coverage"><summary>Disclosure source coverage</summary><ul><li><strong>US House</strong> · available · Index through 09 Dec 2026<p>Filings found: 12 · Parsed: 12 · Pending: 0 · Needs review: 0 · Transaction records: 97</p></li><li><strong>Company officers and directors</strong> · delayed · Index through 04 Dec 2026<p>Filings found: 3074 · Parsed: 3074 · Pending: 0 · Needs review: 0 · Transaction records: 6919</p><p>SEC index is published only through 2026-12-04</p></li><li><strong>US Senate</strong> · unavailable<p>Filings found: 0 · Parsed: 0 · Pending: 0 · Needs review: 0 · Transaction records: 0</p><p>HTTP 403 from efdsearch.senate.gov</p></li></ul></details><ul class="disclosure-notes"><li>Congressional trade disclosures may arrive weeks after a trade; SEC Form 4 is generally due within two business days.</li><li>Reported amounts may be ranges or calculated from reported shares and prices. Transactions do not establish intent or predict future returns.</li><li>Company coverage includes officers and directors reporting on SEC Form 4, across all issuers in the accessible daily indexes.</li></ul></section>
+    </main>
+    <footer class="report-footer"><span>Finsum · 2026-12-09_16-00 · All display times Europe/Berlin</span><span>Estimated AI cost: $0.0436 USD</span></footer>
+  </div>
+</body>
+</html>

@@ -1,0 +1,210 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+  <title>Afternoon briefing · Thursday, 10 December 2026 · Finsum</title>
+  <style>
+    :root { color-scheme: light; --ink:#18342f; --muted:#596a65; --paper:#f2f3ee; --line:#d9e0d7; --green:#225448; --gold:#986519; }
+    * { box-sizing:border-box; }
+    html { scroll-behavior:smooth; }
+    body { margin:0; background:var(--paper); color:var(--ink); font:16px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif; }
+    a { color:#225448; text-decoration-thickness:1px; text-underline-offset:3px; overflow-wrap:anywhere; }
+    a:hover { color:#103e30; }
+    a:focus-visible, summary:focus-visible { outline:3px solid #aa7626; outline-offset:4px; }
+    h1,h2,h3,h4,p { margin:0; }
+    h1,h2,h3 { line-height:1.22; text-wrap:balance; }
+    h1,h3 { font-family:Georgia,"Times New Roman",serif; font-weight:500; }
+    h1 { font-size:clamp(2.3rem,5vw,3.75rem); letter-spacing:-.045em; margin:12px 0 14px; }
+    h2 { font-size:.78rem; font-weight:750; letter-spacing:.12em; text-transform:uppercase; }
+    h3 { font-size:1.65rem; letter-spacing:-.025em; }
+    h4 { font-size:.8rem; font-weight:750; letter-spacing:.03em; margin-bottom:4px; }
+    .page { max-width:1160px; margin:0 auto; padding:0 36px 36px; }
+    .masthead { border-bottom:2px solid var(--ink); display:flex; align-items:center; justify-content:space-between; gap:24px; padding:26px 0 20px; }
+    .brand { font-size:1.25rem; letter-spacing:.2em; font-weight:850; }
+    .brand-note { font-size:.74rem; letter-spacing:.07em; text-transform:uppercase; color:var(--muted); text-align:right; }
+    .hero { padding:38px 0 28px; }
+    .eyebrow { color:var(--muted); font-size:.8rem; font-weight:650; }
+    .hero-deck { max-width:810px; font-size:1.13rem; line-height:1.65; white-space:pre-line; }
+    .overview-sources { margin-top:10px; font-size:.75rem; color:var(--muted); display:flex; align-items:center; gap:7px; flex-wrap:wrap; }
+    .report-meta { margin-top:22px; display:flex; flex-wrap:wrap; gap:6px 24px; color:var(--muted); font-size:.77rem; }
+    .report-meta strong { color:var(--ink); font-weight:650; }
+    .demo-notice,.coverage-notice { border:1px solid #dab773; background:#fff3d8; padding:13px 18px; margin:20px 0 0; font-size:.85rem; border-radius:5px; }
+    .coverage-notice { background:#fbf5e8; margin:0 0 24px; }
+    .layout { display:grid; grid-template-columns:minmax(0,1fr) 300px; gap:36px; align-items:start; }
+    .section-heading { padding:16px 0; border-top:1px solid var(--line); }
+    .story { background:#fff; border:1px solid var(--line); border-radius:7px; padding:28px 30px 24px; margin-bottom:18px; overflow-wrap:anywhere; }
+    .story-meta { display:flex; align-items:center; gap:14px; margin-bottom:13px; }
+    .story-number { font:500 1.22rem Georgia,serif; color:#76837b; }
+    .status { font-size:.63rem; letter-spacing:.08em; text-transform:uppercase; font-weight:750; border-radius:3px; padding:3px 8px; }
+    .status.new { color:#285248; background:#eaf2ed; }
+    .status.updated { color:#80530f; background:#faf0da; }
+    .facts { margin-top:16px; white-space:pre-line; }
+    .impact { border-left:3px solid #90af9d; padding:1px 0 1px 16px; margin-top:22px; }
+    .impact p { font-size:.94rem; white-space:pre-line; }
+    .market-tags { list-style:none; display:flex; flex-wrap:wrap; gap:6px; padding:0; margin:18px 0 0; }
+    .market-tags li { font-size:.7rem; color:#50625a; border:1px solid #dfe5df; border-radius:3px; padding:2px 8px; }
+    .uncertainty { color:var(--muted); font-size:.82rem; margin-top:18px; white-space:pre-line; }
+    .uncertainty strong { display:block; color:#475d53; font-size:.73rem; margin-bottom:4px; }
+    .story-sources { border-top:1px solid #e8ece6; padding-top:14px; margin-top:20px; font-size:.75rem; display:flex; align-items:center; gap:7px; flex-wrap:wrap; }
+    .story-sources>span:first-child { margin-right:3px; color:var(--muted); }
+    .citation { font-weight:650; text-decoration:none; padding:2px; }
+    .citation:hover { text-decoration:underline; }
+    .source-unavailable { color:#89571b; font-size:.75rem; }
+    .reported-statement { background:#f6f5ef; padding:13px 15px; margin-top:18px; border-radius:4px; font-size:.78rem; }
+    .reported-statement strong { display:block; font-size:.74rem; margin-bottom:3px; }
+    .reported-statement p { color:var(--muted); }
+    .sidebar-section { margin-bottom:30px; }
+    .upcoming-list { list-style:none; margin:0; padding:0; }
+    .upcoming-list li { margin-bottom:20px; padding-bottom:20px; border-bottom:1px solid var(--line); }
+    .event-time { color:var(--muted); font-size:.74rem; font-weight:650; margin-bottom:6px; }
+    .upcoming-list h3 { font-size:1.17rem; margin-bottom:8px; line-height:1.35; }
+    .source-list { margin:0; padding-left:22px; font-size:.79rem; }
+    .source-list li { padding:0 0 20px 3px; scroll-margin-top:20px; overflow-wrap:anywhere; }
+    .source-list li::marker { font-weight:700; color:var(--green); }
+    .source-list li:target { background:#fff3d8; border-radius:3px; }
+    .source-name { display:block; text-transform:uppercase; letter-spacing:.04em; font-size:.64rem; font-weight:750; margin-bottom:4px; }
+    .source-title { display:block; line-height:1.5; }
+    .source-date { display:block; color:var(--muted); font-size:.67rem; margin-top:5px; }
+    .muted { color:var(--muted); font-size:.81rem; }
+    .quiet { border:1px solid var(--line); border-radius:7px; background:white; padding:32px; margin-bottom:24px; }
+    .quiet h3 { margin-bottom:12px; }
+    .quiet p { color:var(--muted); font-size:.92rem; }
+    .disclosures { margin:28px 0; padding-top:24px; border-top:1px solid var(--ink); }
+    .disclosures>h2 { margin-bottom:10px; }
+    .disclosure-grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:16px; margin:18px 0; }
+    .disclosure-item { padding:22px; background:white; border:1px solid var(--line); border-radius:7px; overflow-wrap:anywhere; }
+    .disclosure-item h3 { font-size:1.3rem; margin:10px 0; }
+    .disclosure-heading { display:flex; align-items:center; gap:10px; font-size:.75rem; color:var(--muted); }
+    .disclosure-person,.disclosure-link,.disclosure-flags { font-size:.78rem; margin-top:9px; }
+    .disclosure-amount { font-size:1.3rem; margin:12px 0 4px; }
+    .disclosure-amount>span { font-size:.7rem; color:var(--muted); }
+    .disclosure-warning { margin-top:12px; padding:12px 16px; background:#fbf5e8; border:1px solid #dab773; border-radius:5px; font-size:.83rem; }
+    .disclosure-coverage ul,.disclosure-notes { padding-left:20px; font-size:.78rem; color:var(--muted); }
+    .disclosure-coverage li { margin:12px 0; }
+    .disclosure-notes { margin-top:14px; }
+    @media(max-width:580px) { .disclosure-grid { grid-template-columns:1fr; } }
+    .coverage { margin-top:24px; border-top:1px solid var(--ink); padding-top:22px; scroll-margin-top:20px; }
+    .coverage>h2 { margin-bottom:15px; }
+    .coverage-notes { padding-left:20px; margin:0 0 20px; font-size:.83rem; color:var(--muted); }
+    .coverage-notes li { margin-bottom:6px; }
+    details { border:1px solid var(--line); border-radius:5px; padding:13px 18px; }
+    summary { cursor:pointer; font-size:.8rem; font-weight:650; }
+    .source-statuses { list-style:none; margin:18px 0 0; padding:0; display:grid; grid-template-columns:1fr 1fr; gap:16px 28px; }
+    .source-statuses li { font-size:.73rem; overflow-wrap:anywhere; }
+    .source-statuses li>div { display:flex; flex-wrap:wrap; gap:8px; align-items:center; }
+    .source-statuses li>span,.source-statuses li>p { display:block; color:var(--muted); margin-top:5px; }
+    .availability { font-size:.6rem; text-transform:uppercase; font-weight:700; letter-spacing:.03em; }
+    .available { color:#31714f; }
+    .unavailable { color:#97601b; }
+    .report-footer { display:flex; flex-wrap:wrap; justify-content:space-between; gap:8px 24px; color:var(--muted); font-size:.68rem; padding-top:25px; }
+    .sr-only { position:absolute; width:1px; height:1px; padding:0; margin:-1px; overflow:hidden; clip:rect(0,0,0,0); white-space:nowrap; border:0; }
+    @media(max-width:900px) { .layout { grid-template-columns:minmax(0,1fr); gap:12px; } .sidebar { display:grid; grid-template-columns:1fr 1fr; gap:28px; } }
+    @media(max-width:580px) { .page { padding:0 18px 26px; } .masthead { gap:12px; padding-top:20px; } .brand-note { font-size:.6rem; max-width:135px; } .hero { padding-top:26px; } .hero-deck { font-size:1rem; } .story { padding:23px 20px 20px; } .story h3 { font-size:1.45rem; } .sidebar,.source-statuses { grid-template-columns:1fr; } .sidebar { gap:0; } .report-meta { display:block; } .report-meta>span { display:block; margin-top:6px; } }
+    @media print { body { background:white; font-size:10pt; } .page { max-width:none; padding:0; } .layout { display:block; } .sidebar { display:block; } .story { break-inside:avoid; border-radius:0; padding:18px 20px; } .story h3 { font-size:17pt; } a { color:inherit; } h1 { font-size:30pt; } .hero { padding-top:20px; } .source-list { columns:2; column-gap:28px; } .source-list li { break-inside:avoid; } details:not([open])>.source-statuses { display:none; } .demo-notice,.coverage-notice { print-color-adjust:exact; } }
+  </style>
+</head>
+<body>
+  <div class="page">
+    <header class="masthead"><div class="brand">FINSUM</div><p class="brand-note">Global developments<br>US &amp; European equities</p></header>
+    
+    <main>
+      <section class="hero" aria-labelledby="report-title">
+        <p class="eyebrow">Thursday, 10 December 2026 · Europe/Berlin</p>
+        <h1 id="report-title">Afternoon briefing</h1>
+        <p class="hero-deck">US inflation rose to 3.7% annually in November despite a monthly price decline, while Switzerland kept its policy rate at zero. Nvidia disclosed further legal and infrastructure risks, and Tencent pledged to help refinance Ubisoft’s debt.</p>
+        <div class="overview-sources"><span>Overview sources</span> <a class="citation" href="#source-1" aria-label="Source 1: Guardian World">[1]</a> <a class="citation" href="#source-2" aria-label="Source 2: CNBC World">[2]</a> <a class="citation" href="#source-3" aria-label="Source 3: Guardian Business">[3]</a> <a class="citation" href="#source-4" aria-label="Source 4: CNBC World">[4]</a></div>
+        <div class="report-meta"><span><strong>Generated</strong> <time datetime="2026-12-10T15:00:26.279Z">10 Dec 2026, 16:00 CET</time></span><span><strong>Coverage</strong> <time datetime="2026-12-10T08:00:05.398Z">10 Dec 2026, 09:00 CET</time> – <time datetime="2026-12-10T15:00:06.234Z">10 Dec 2026, 16:00 CET</time></span></div>
+      </section>
+      <aside class="coverage-notice" role="note"><strong>Coverage is incomplete.</strong> <a href="#coverage">Read the coverage notes</a>.</aside>
+      <div class="layout">
+        <section class="developments" aria-labelledby="developments-title">
+          <h2 class="section-heading" id="developments-title">Material developments</h2>
+          <article class="story" aria-labelledby="story-1">
+      <div class="story-meta"><span class="story-number">01</span><span class="status new">New</span></div>
+      <h3 id="story-1">US annual inflation rises despite monthly decline</h3>
+      <p class="facts">The US consumer price index rose 3.7% year over year in November, while prices fell 0.1% from October, the Guardian reports. CNBC’s cited consensus forecast had anticipated those same figures.</p>
+      
+      <div class="impact"><h4>Why it matters</h4><p>Persistent annual inflation could constrain the scope for lower interest rates, with implications for equity valuations and borrowing costs.</p></div>
+      <ul class="market-tags" aria-label="Affected markets and sectors"><li>US equities</li><li>US bonds</li></ul>
+      <p class="uncertainty"><strong>What remains uncertain</strong> One monthly report does not establish the future path of inflation or monetary policy.</p>
+      <div class="story-sources"><span>Sources</span> <a class="citation" href="#source-1" aria-label="Source 1: Guardian World">[1]</a> <a class="citation" href="#source-5" aria-label="Source 5: CNBC World">[5]</a></div>
+    </article><article class="story" aria-labelledby="story-2">
+      <div class="story-meta"><span class="story-number">02</span><span class="status updated">Updated</span></div>
+      <h3 id="story-2">Nvidia flags subpoena and data-center constraints</h3>
+      <p class="facts">The Guardian reports that Nvidia received a grand jury subpoena concerning Megaspeed and disclosed potential fines from investigations into possible chip smuggling to China. Nvidia also warned of customer challenges raising capital and securing land, power and completed data-center infrastructure.</p>
+      
+      <div class="impact"><h4>Why it matters</h4><p>Legal costs and delayed infrastructure could affect Nvidia’s returns and the timing of demand across the AI supply chain.</p></div>
+      <ul class="market-tags" aria-label="Affected markets and sectors"><li>US semiconductors</li><li>AI infrastructure</li></ul>
+      <p class="uncertainty"><strong>What remains uncertain</strong> The subpoena is not a finding of wrongdoing, and the scale or timing of any fines and infrastructure delays is unknown.</p>
+      <div class="story-sources"><span>Sources</span> <a class="citation" href="#source-3" aria-label="Source 3: Guardian Business">[3]</a></div>
+    </article><article class="story" aria-labelledby="story-3">
+      <div class="story-meta"><span class="story-number">03</span><span class="status new">New</span></div>
+      <h3 id="story-3">Swiss central bank holds at zero</h3>
+      <p class="facts">The Swiss National Bank held its key interest rate at 0% in its final monetary policy decision of 2026, CNBC reports.</p>
+      
+      <div class="impact"><h4>Why it matters</h4><p>The decision maintains a low domestic policy-rate backdrop for Swiss borrowers and equity valuations.</p></div>
+      <ul class="market-tags" aria-label="Affected markets and sectors"><li>Swiss equities</li><li>Swiss bonds</li></ul>
+      <p class="uncertainty"><strong>What remains uncertain</strong> The supplied report does not detail the bank’s outlook or future policy intentions.</p>
+      <div class="story-sources"><span>Sources</span> <a class="citation" href="#source-2" aria-label="Source 2: CNBC World">[2]</a></div>
+    </article><article class="story" aria-labelledby="story-4">
+      <div class="story-meta"><span class="story-number">04</span><span class="status new">New</span></div>
+      <h3 id="story-4">Tencent pledges Ubisoft refinancing help</h3>
+      <p class="facts">Tencent pledged to help refinance Ubisoft’s debt. Ubisoft shares jumped 17%, according to CNBC’s headline.</p>
+      
+      <div class="impact"><h4>Why it matters</h4><p>Refinancing support could ease financial pressure on the games publisher, depending on its terms and completion.</p></div>
+      <ul class="market-tags" aria-label="Affected markets and sectors"><li>European gaming equities</li><li>Corporate credit</li></ul>
+      <p class="uncertainty"><strong>What remains uncertain</strong> The supplied excerpt does not specify the refinancing terms or establish that it has been completed.</p>
+      <div class="story-sources"><span>Sources</span> <a class="citation" href="#source-4" aria-label="Source 4: CNBC World">[4]</a></div>
+    </article><article class="story" aria-labelledby="story-5">
+      <div class="story-meta"><span class="story-number">05</span><span class="status new">New</span></div>
+      <h3 id="story-5">Gatwick outlines £7 billion expansion</h3>
+      <p class="facts">Gatwick plans to expand both terminals alongside a second runway, with total redevelopment spending expected at £7 billion. The airport puts runway works at £3.6 billion, up from a previously quoted £2.2 billion, and aims to bring its emergency runway into routine use by 2035.</p>
+      
+      <div class="impact"><h4>Why it matters</h4><p>The plan could create long-term opportunities for construction and aviation suppliers, while higher projected runway costs illustrate capital-execution risk.</p></div>
+      <ul class="market-tags" aria-label="Affected markets and sectors"><li>UK infrastructure</li><li>European airlines</li><li>Construction</li></ul>
+      <p class="uncertainty"><strong>What remains uncertain</strong> The expansion and its anticipated capacity benefits are plans, not completed works.</p>
+      <div class="story-sources"><span>Sources</span> <a class="citation" href="#source-6" aria-label="Source 6: Guardian World">[6]</a></div>
+    </article><article class="story" aria-labelledby="story-6">
+      <div class="story-meta"><span class="story-number">06</span><span class="status new">New</span></div>
+      <h3 id="story-6">Amazon warns of response to proposed New York delivery rules</h3>
+      <p class="facts">Proposed New York legislation backed by Mayor Zohran Mamdani would require additional safety training and worker protections in last-mile delivery operations, the Guardian reports. CNBC says Amazon warned that customers could face a $5 surcharge or that it might move operations out of the city if the bill passes.</p>
+      
+      <div class="impact"><h4>Why it matters</h4><p>If enacted, the rules could affect delivery costs and operating choices for Amazon’s New York network.</p></div>
+      <ul class="market-tags" aria-label="Affected markets and sectors"><li>US e-commerce</li><li>Delivery and logistics</li></ul>
+      <p class="uncertainty"><strong>What remains uncertain</strong> The legislation has not been enacted; Amazon’s stated responses are conditional, not completed actions.</p>
+      <div class="story-sources"><span>Sources</span> <a class="citation" href="#source-7" aria-label="Source 7: CNBC World">[7]</a> <a class="citation" href="#source-8" aria-label="Source 8: Guardian Business">[8]</a></div>
+    </article><article class="story" aria-labelledby="story-7">
+      <div class="story-meta"><span class="story-number">07</span><span class="status new">New</span></div>
+      <h3 id="story-7">Nationwide forecasts modest UK housing recovery</h3>
+      <p class="facts">Nationwide forecasts a 1% rise in average UK house prices in 2027, with higher energy and mortgage costs weighing on buyers. It expects a subdued start to the year followed by a gradual recovery.</p>
+      
+      <div class="impact"><h4>Why it matters</h4><p>A subdued housing market could limit near-term demand for housebuilders and housing-related services.</p></div>
+      <ul class="market-tags" aria-label="Affected markets and sectors"><li>UK housebuilders</li><li>UK banks</li><li>Housing-related equities</li></ul>
+      <p class="uncertainty"><strong>What remains uncertain</strong> This is a forecast, not an observed 2027 outcome.</p>
+      <div class="story-sources"><span>Sources</span> <a class="citation" href="#source-9" aria-label="Source 9: Guardian Business">[9]</a></div>
+    </article><article class="story" aria-labelledby="story-8">
+      <div class="story-meta"><span class="story-number">08</span><span class="status new">New</span></div>
+      <h3 id="story-8">Putin signals continuation of Ukraine war</h3>
+      <p class="facts">At his annual press conference, Vladimir Putin vowed to continue the war in Ukraine and bolster Russia’s military presence in Kaliningrad, the Guardian reports. He offered no timeline for ending the war.</p>
+      
+      <div class="impact"><h4>Why it matters</h4><p>A prolonged conflict could sustain geopolitical uncertainty relevant to European energy, defense spending and supply chains.</p></div>
+      <ul class="market-tags" aria-label="Affected markets and sectors"><li>European energy</li><li>European defense</li></ul>
+      <p class="uncertainty"><strong>What remains uncertain</strong> The duration and consequences of the war remain uncertain; statements of intent do not establish future outcomes.</p>
+      <div class="story-sources"><span>Sources</span> <a class="citation" href="#source-10" aria-label="Source 10: Guardian World">[10]</a></div>
+    </article>
+        </section>
+        <aside class="sidebar" aria-label="Upcoming events and source references">
+          <section class="sidebar-section" aria-labelledby="upcoming-title"><h2 class="section-heading" id="upcoming-title">What to watch next</h2><ol class="upcoming-list"><li><p class="event-time">December 10, 2026; time not specified</p><h3>Nvidia CEO Jensen Huang is scheduled to appear before a closed-door US House intelligence committee hearing.</h3><div><a class="citation" href="#source-11" aria-label="Source 11: Guardian Business">[11]</a></div></li></ol></section>
+          <section class="sidebar-section" aria-labelledby="sources-title"><h2 class="section-heading" id="sources-title">Sources &amp; further reading</h2><ol class="source-list"><li id="source-1"><span class="source-name">Guardian World</span><a class="source-title" href="https://www.theguardian.com/business/2026/dec/10/us-inflation-remains-stubbornly-high-as-consumer-prices-rise" target="_blank" rel="noopener noreferrer">US inflation remains stubbornly high as consumer prices rise<span class="sr-only"> (opens in a new tab)</span></a><span class="source-date"><time datetime="2026-12-10T13:47:09.000Z">10 Dec 2026, 14:47 CET</time></span></li><li id="source-2"><span class="source-name">CNBC World</span><a class="source-title" href="https://www.cnbc.com/2026/12/10/switzerland-snb-interest-rates-zero-fed-trump.html" target="_blank" rel="noopener noreferrer">Trump wants the world’s lowest interest rates. Here’s how Switzerland is staying at zero<span class="sr-only"> (opens in a new tab)</span></a><span class="source-date"><time datetime="2026-12-10T14:05:17.000Z">10 Dec 2026, 15:05 CET</time></span></li><li id="source-3"><span class="source-name">Guardian Business</span><a class="source-title" href="https://www.theguardian.com/business/live/2026/dec/10/uk-house-price-falls-demand-falters-recovery-stock-markets-ftse-fed-nvidia-latest-news-updates" target="_blank" rel="noopener noreferrer">Gatwick airport to build second runway and expand terminals in £7bn expansion push – business live<span class="sr-only"> (opens in a new tab)</span></a><span class="source-date"><time datetime="2026-12-10T14:08:22.000Z">10 Dec 2026, 15:08 CET</time></span></li><li id="source-4"><span class="source-name">CNBC World</span><a class="source-title" href="https://www.cnbc.com/2026/12/10/assassins-creed-maker-ubisoft.html" target="_blank" rel="noopener noreferrer">&#39;Assassin’s Creed&#39; maker Ubisoft jumps 17% as Tencent pledges to help refinance its debt<span class="sr-only"> (opens in a new tab)</span></a><span class="source-date"><time datetime="2026-12-10T12:12:44.000Z">10 Dec 2026, 13:12 CET</time></span></li><li id="source-5"><span class="source-name">CNBC World</span><a class="source-title" href="https://www.cnbc.com/2026/12/10/cpi-inflation-report-november-2026.html" target="_blank" rel="noopener noreferrer">U.S. consumer prices dip in November, but annual rate still 3.7%<span class="sr-only"> (opens in a new tab)</span></a><span class="source-date"><time datetime="2026-12-10T14:38:40.000Z">10 Dec 2026, 15:38 CET</time></span></li><li id="source-6"><span class="source-name">Guardian World</span><a class="source-title" href="https://www.theguardian.com/uk-news/2026/dec/10/london-gatwick-airport-plans-expand-terminals-second-runway" target="_blank" rel="noopener noreferrer">Gatwick announces plan to expand both terminals alongside second runway<span class="sr-only"> (opens in a new tab)</span></a><span class="source-date"><time datetime="2026-12-10T14:46:56.000Z">10 Dec 2026, 15:46 CET</time></span></li><li id="source-7"><span class="source-name">CNBC World</span><a class="source-title" href="https://www.cnbc.com/2026/12/10/amazon-nyc-delivery-protection-act-vote.html" target="_blank" rel="noopener noreferrer">Mamdani-backed Amazon delivery bill faces vote next week, targeting tech giant’s NYC network<span class="sr-only"> (opens in a new tab)</span></a><span class="source-date"><time datetime="2026-12-10T13:26:08.000Z">10 Dec 2026, 14:26 CET</time></span></li><li id="source-8"><span class="source-name">Guardian Business</span><a class="source-title" href="https://www.theguardian.com/commentisfree/2026/dec/10/zohran-mamdani-amazon-delivery" target="_blank" rel="noopener noreferrer">Mamdani is facing off with Amazon – and Amazon is playing dirty | Steven Greenhouse<span class="sr-only"> (opens in a new tab)</span></a><span class="source-date"><time datetime="2026-12-10T11:00:26.000Z">10 Dec 2026, 12:00 CET</time></span></li><li id="source-9"><span class="source-name">Guardian Business</span><a class="source-title" href="https://www.theguardian.com/business/2026/dec/10/uk-housing-market-2027-house-prices-energy-mortgage-costs-nationwide" target="_blank" rel="noopener noreferrer">Modest recovery in UK housing market expected in 2027<span class="sr-only"> (opens in a new tab)</span></a><span class="source-date"><time datetime="2026-12-10T10:34:45.000Z">10 Dec 2026, 11:34 CET</time></span></li><li id="source-10"><span class="source-name">Guardian World</span><a class="source-title" href="https://www.theguardian.com/world/2026/dec/10/vladimir-putin-ukraine-war-veiled-nuclear-threat-annual-press-conference" target="_blank" rel="noopener noreferrer">Putin doubles down on Ukraine war and makes veiled nuclear threat at annual press conference<span class="sr-only"> (opens in a new tab)</span></a><span class="source-date"><time datetime="2026-12-10T14:29:25.000Z">10 Dec 2026, 15:29 CET</time></span></li><li id="source-11"><span class="source-name">Guardian Business</span><a class="source-title" href="https://www.theguardian.com/technology/2026/dec/10/jensen-huang-testify-house-intelligence-committee" target="_blank" rel="noopener noreferrer">Jensen Huang to testify before the House intelligence committee<span class="sr-only"> (opens in a new tab)</span></a><span class="source-date"><time datetime="2026-12-10T10:00:24.000Z">10 Dec 2026, 11:00 CET</time></span></li></ol></section>
+        </aside>
+      </div>
+      <section class="coverage" id="coverage" aria-labelledby="coverage-title"><h2 id="coverage-title">Coverage &amp; context</h2><ul class="coverage-notes"><li>BBC World: collection gap from 2026-12-10T10:05:00.097Z to 2026-12-10T13:05:00.103Z.</li><li>BBC Business: collection gap from 2026-12-10T10:05:00.896Z to 2026-12-10T13:05:00.846Z.</li><li>Guardian World: collection gap from 2026-12-10T10:05:01.651Z to 2026-12-10T13:05:01.429Z.</li><li>Guardian Business: collection gap from 2026-12-10T10:05:02.335Z to 2026-12-10T13:05:02.087Z.</li><li>CNBC World: collection gap from 2026-12-10T10:05:03.094Z to 2026-12-10T13:05:02.744Z.</li><li>Federal Reserve: collection gap from 2026-12-10T10:05:04.314Z to 2026-12-10T13:05:03.511Z.</li><li>ECB: collection gap from 2026-12-10T10:05:04.789Z to 2026-12-10T13:05:03.991Z.</li><li>BEA: collection gap from 2026-12-10T10:05:05.243Z to 2026-12-10T13:05:04.374Z.</li><li>Public English-language feeds provide selective coverage, not a complete global news or economic-calendar service.</li><li>Social statements are included only when reported by the news sources; there is no direct X or Truth Social collection.</li></ul><details open><summary>Source collection status · 8 of 8 available</summary><ul class="source-statuses"><li><div><span class="availability available">Available</span><strong>BBC World</strong></div><span>Last successful collection: <time datetime="2026-12-10T15:00:00.154Z">10 Dec 2026, 16:00 CET</time></span></li><li><div><span class="availability available">Available</span><strong>BBC Business</strong></div><span>Last successful collection: <time datetime="2026-12-10T15:00:00.768Z">10 Dec 2026, 16:00 CET</time></span></li><li><div><span class="availability available">Available</span><strong>Guardian World</strong></div><span>Last successful collection: <time datetime="2026-12-10T15:00:01.394Z">10 Dec 2026, 16:00 CET</time></span></li><li><div><span class="availability available">Available</span><strong>Guardian Business</strong></div><span>Last successful collection: <time datetime="2026-12-10T15:00:02.082Z">10 Dec 2026, 16:00 CET</time></span></li><li><div><span class="availability available">Available</span><strong>CNBC World</strong></div><span>Last successful collection: <time datetime="2026-12-10T15:00:02.858Z">10 Dec 2026, 16:00 CET</time></span></li><li><div><span class="availability available">Available</span><strong>Federal Reserve</strong></div><span>Last successful collection: <time datetime="2026-12-10T15:00:03.637Z">10 Dec 2026, 16:00 CET</time></span></li><li><div><span class="availability available">Available</span><strong>ECB</strong></div><span>Last successful collection: <time datetime="2026-12-10T15:00:04.173Z">10 Dec 2026, 16:00 CET</time></span></li><li><div><span class="availability available">Available</span><strong>BEA</strong></div><span>Last successful collection: <time datetime="2026-12-10T15:00:04.627Z">10 Dec 2026, 16:00 CET</time></span></li></ul></details></section>
+      <section class="disclosures" id="disclosures" aria-labelledby="disclosure-title"><h2 id="disclosure-title">Newly disclosed trades</h2><p class="muted">Collected as of <time datetime="2026-12-10T15:00:26.293Z">10 Dec 2026, 16:00 CET</time> · 5 entries selected from 4019 unreported transaction records in the recent filing window.</p><p class="disclosure-warning">Disclosure coverage is incomplete. Source availability and pending documents are shown below.</p><div class="disclosure-grid"><article class="disclosure-item"><div class="disclosure-heading"><span class="status new">purchase</span><span>stock</span></div><h3>3M Company Common Stock (MMM)</h3><p class="disclosure-person">Maria Elvira Salazar · House member · Owner: not specified</p><p class="disclosure-amount">$1,001 – $15,000 <span>USD</span></p><p class="muted">disclosed range · Traded 05 Nov 2026 · Filed 08 Dec 2026</p><p class="disclosure-link"><a href="https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037940.pdf" target="_blank" rel="noopener noreferrer">Original disclosure<span class="sr-only"> (opens in a new tab)</span></a></p></article><article class="disclosure-item"><div class="disclosure-heading"><span class="status updated">sale</span><span>stock</span></div><h3>Taboola.com Ltd. - Ordinary Shares (TBLA)</h3><p class="disclosure-person">Daniel Goldman · House member · Owner: not specified</p><p class="disclosure-amount">$1,001 – $15,000 <span>USD</span></p><p class="muted">disclosed range · Traded 16 Nov 2026 · Filed 07 Dec 2026</p><p class="disclosure-link"><a href="https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037942.pdf" target="_blank" rel="noopener noreferrer">Original disclosure<span class="sr-only"> (opens in a new tab)</span></a></p></article><article class="disclosure-item"><div class="disclosure-heading"><span class="status new">purchase</span><span>stock</span></div><h3>Chiron Real Estate Inc. (XRN)</h3><p class="disclosure-person">Whitlock Matthew Fitzsimmons · Chief Investment Officer · Owner: reported owners</p><p class="disclosure-amount">≈ $33,530 <span>USD</span></p><p class="muted">shares × reported price · Traded 04 Dec 2026 · Filed 04 Dec 2026</p><p class="disclosure-flags">2 distinct reporting groups disclosed purchases within seven days</p><p class="disclosure-link"><a href="https://www.sec.gov/Archives/edgar/data/1533615/0001628280-26-077496.txt" target="_blank" rel="noopener noreferrer">Original disclosure<span class="sr-only"> (opens in a new tab)</span></a></p></article><article class="disclosure-item"><div class="disclosure-heading"><span class="status new">purchase</span><span>stock</span></div><h3>Primis Financial Corp. (FRST)</h3><p class="disclosure-person">Saunders Jason Brock · Director · Owner: reported owners</p><p class="disclosure-amount">≈ $6,940 <span>USD</span></p><p class="muted">shares × reported price · Traded 01 Dec 2026 · Filed 03 Dec 2026</p><p class="disclosure-flags">2 distinct reporting groups disclosed purchases within seven days</p><p class="disclosure-link"><a href="https://www.sec.gov/Archives/edgar/data/1325670/0001193125-26-487327.txt" target="_blank" rel="noopener noreferrer">Original disclosure<span class="sr-only"> (opens in a new tab)</span></a></p></article><article class="disclosure-item"><div class="disclosure-heading"><span class="status new">purchase</span><span>stock</span></div><h3>NATUZZI S P A (NTZ)</h3><p class="disclosure-person">NATUZZI PASQUALE · Director · Owner: reported owners</p><p class="disclosure-amount">≈ $20,196,462.19 <span>USD</span></p><p class="muted">shares × reported price · Traded 01 Dec 2026 · Filed 03 Dec 2026</p><p class="disclosure-link"><a href="https://www.sec.gov/Archives/edgar/data/900391/0001193125-26-486834.txt" target="_blank" rel="noopener noreferrer">Original disclosure<span class="sr-only"> (opens in a new tab)</span></a></p></article></div><details class="disclosure-coverage"><summary>Disclosure source coverage</summary><ul><li><strong>US House</strong> · available · Index through 10 Dec 2026<p>Filings found: 19 · Parsed: 15 · Pending: 0 · Needs review: 4 · Transaction records: 123</p></li><li><strong>Company officers and directors</strong> · delayed · Index through 04 Dec 2026<p>Filings found: 3074 · Parsed: 3074 · Pending: 0 · Needs review: 0 · Transaction records: 6919</p><p>SEC index is published only through 2026-12-04</p></li><li><strong>US Senate</strong> · unavailable<p>Filings found: 0 · Parsed: 0 · Pending: 0 · Needs review: 0 · Transaction records: 0</p><p>HTTP 403 from efdsearch.senate.gov</p></li></ul></details><ul class="disclosure-notes"><li>Congressional trade disclosures may arrive weeks after a trade; SEC Form 4 is generally due within two business days.</li><li>Reported amounts may be ranges or calculated from reported shares and prices. Transactions do not establish intent or predict future returns.</li><li>Company coverage includes officers and directors reporting on SEC Form 4, across all issuers in the accessible daily indexes.</li></ul></section>
+    </main>
+    <footer class="report-footer"><span>Finsum · 2026-12-10_16-00 · All display times Europe/Berlin</span><span>Estimated AI cost: $0.0530 USD</span></footer>
+  </div>
+</body>
+</html>

@@ -1,0 +1,201 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+  <title>Morning briefing · Thursday, 10 December 2026 · Finsum</title>
+  <style>
+    :root { color-scheme: light; --ink:#18342f; --muted:#596a65; --paper:#f2f3ee; --line:#d9e0d7; --green:#225448; --gold:#986519; }
+    * { box-sizing:border-box; }
+    html { scroll-behavior:smooth; }
+    body { margin:0; background:var(--paper); color:var(--ink); font:16px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif; }
+    a { color:#225448; text-decoration-thickness:1px; text-underline-offset:3px; overflow-wrap:anywhere; }
+    a:hover { color:#103e30; }
+    a:focus-visible, summary:focus-visible { outline:3px solid #aa7626; outline-offset:4px; }
+    h1,h2,h3,h4,p { margin:0; }
+    h1,h2,h3 { line-height:1.22; text-wrap:balance; }
+    h1,h3 { font-family:Georgia,"Times New Roman",serif; font-weight:500; }
+    h1 { font-size:clamp(2.3rem,5vw,3.75rem); letter-spacing:-.045em; margin:12px 0 14px; }
+    h2 { font-size:.78rem; font-weight:750; letter-spacing:.12em; text-transform:uppercase; }
+    h3 { font-size:1.65rem; letter-spacing:-.025em; }
+    h4 { font-size:.8rem; font-weight:750; letter-spacing:.03em; margin-bottom:4px; }
+    .page { max-width:1160px; margin:0 auto; padding:0 36px 36px; }
+    .masthead { border-bottom:2px solid var(--ink); display:flex; align-items:center; justify-content:space-between; gap:24px; padding:26px 0 20px; }
+    .brand { font-size:1.25rem; letter-spacing:.2em; font-weight:850; }
+    .brand-note { font-size:.74rem; letter-spacing:.07em; text-transform:uppercase; color:var(--muted); text-align:right; }
+    .hero { padding:38px 0 28px; }
+    .eyebrow { color:var(--muted); font-size:.8rem; font-weight:650; }
+    .hero-deck { max-width:810px; font-size:1.13rem; line-height:1.65; white-space:pre-line; }
+    .overview-sources { margin-top:10px; font-size:.75rem; color:var(--muted); display:flex; align-items:center; gap:7px; flex-wrap:wrap; }
+    .report-meta { margin-top:22px; display:flex; flex-wrap:wrap; gap:6px 24px; color:var(--muted); font-size:.77rem; }
+    .report-meta strong { color:var(--ink); font-weight:650; }
+    .demo-notice,.coverage-notice { border:1px solid #dab773; background:#fff3d8; padding:13px 18px; margin:20px 0 0; font-size:.85rem; border-radius:5px; }
+    .coverage-notice { background:#fbf5e8; margin:0 0 24px; }
+    .layout { display:grid; grid-template-columns:minmax(0,1fr) 300px; gap:36px; align-items:start; }
+    .section-heading { padding:16px 0; border-top:1px solid var(--line); }
+    .story { background:#fff; border:1px solid var(--line); border-radius:7px; padding:28px 30px 24px; margin-bottom:18px; overflow-wrap:anywhere; }
+    .story-meta { display:flex; align-items:center; gap:14px; margin-bottom:13px; }
+    .story-number { font:500 1.22rem Georgia,serif; color:#76837b; }
+    .status { font-size:.63rem; letter-spacing:.08em; text-transform:uppercase; font-weight:750; border-radius:3px; padding:3px 8px; }
+    .status.new { color:#285248; background:#eaf2ed; }
+    .status.updated { color:#80530f; background:#faf0da; }
+    .facts { margin-top:16px; white-space:pre-line; }
+    .impact { border-left:3px solid #90af9d; padding:1px 0 1px 16px; margin-top:22px; }
+    .impact p { font-size:.94rem; white-space:pre-line; }
+    .market-tags { list-style:none; display:flex; flex-wrap:wrap; gap:6px; padding:0; margin:18px 0 0; }
+    .market-tags li { font-size:.7rem; color:#50625a; border:1px solid #dfe5df; border-radius:3px; padding:2px 8px; }
+    .uncertainty { color:var(--muted); font-size:.82rem; margin-top:18px; white-space:pre-line; }
+    .uncertainty strong { display:block; color:#475d53; font-size:.73rem; margin-bottom:4px; }
+    .story-sources { border-top:1px solid #e8ece6; padding-top:14px; margin-top:20px; font-size:.75rem; display:flex; align-items:center; gap:7px; flex-wrap:wrap; }
+    .story-sources>span:first-child { margin-right:3px; color:var(--muted); }
+    .citation { font-weight:650; text-decoration:none; padding:2px; }
+    .citation:hover { text-decoration:underline; }
+    .source-unavailable { color:#89571b; font-size:.75rem; }
+    .reported-statement { background:#f6f5ef; padding:13px 15px; margin-top:18px; border-radius:4px; font-size:.78rem; }
+    .reported-statement strong { display:block; font-size:.74rem; margin-bottom:3px; }
+    .reported-statement p { color:var(--muted); }
+    .sidebar-section { margin-bottom:30px; }
+    .upcoming-list { list-style:none; margin:0; padding:0; }
+    .upcoming-list li { margin-bottom:20px; padding-bottom:20px; border-bottom:1px solid var(--line); }
+    .event-time { color:var(--muted); font-size:.74rem; font-weight:650; margin-bottom:6px; }
+    .upcoming-list h3 { font-size:1.17rem; margin-bottom:8px; line-height:1.35; }
+    .source-list { margin:0; padding-left:22px; font-size:.79rem; }
+    .source-list li { padding:0 0 20px 3px; scroll-margin-top:20px; overflow-wrap:anywhere; }
+    .source-list li::marker { font-weight:700; color:var(--green); }
+    .source-list li:target { background:#fff3d8; border-radius:3px; }
+    .source-name { display:block; text-transform:uppercase; letter-spacing:.04em; font-size:.64rem; font-weight:750; margin-bottom:4px; }
+    .source-title { display:block; line-height:1.5; }
+    .source-date { display:block; color:var(--muted); font-size:.67rem; margin-top:5px; }
+    .muted { color:var(--muted); font-size:.81rem; }
+    .quiet { border:1px solid var(--line); border-radius:7px; background:white; padding:32px; margin-bottom:24px; }
+    .quiet h3 { margin-bottom:12px; }
+    .quiet p { color:var(--muted); font-size:.92rem; }
+    .disclosures { margin:28px 0; padding-top:24px; border-top:1px solid var(--ink); }
+    .disclosures>h2 { margin-bottom:10px; }
+    .disclosure-grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:16px; margin:18px 0; }
+    .disclosure-item { padding:22px; background:white; border:1px solid var(--line); border-radius:7px; overflow-wrap:anywhere; }
+    .disclosure-item h3 { font-size:1.3rem; margin:10px 0; }
+    .disclosure-heading { display:flex; align-items:center; gap:10px; font-size:.75rem; color:var(--muted); }
+    .disclosure-person,.disclosure-link,.disclosure-flags { font-size:.78rem; margin-top:9px; }
+    .disclosure-amount { font-size:1.3rem; margin:12px 0 4px; }
+    .disclosure-amount>span { font-size:.7rem; color:var(--muted); }
+    .disclosure-warning { margin-top:12px; padding:12px 16px; background:#fbf5e8; border:1px solid #dab773; border-radius:5px; font-size:.83rem; }
+    .disclosure-coverage ul,.disclosure-notes { padding-left:20px; font-size:.78rem; color:var(--muted); }
+    .disclosure-coverage li { margin:12px 0; }
+    .disclosure-notes { margin-top:14px; }
+    @media(max-width:580px) { .disclosure-grid { grid-template-columns:1fr; } }
+    .coverage { margin-top:24px; border-top:1px solid var(--ink); padding-top:22px; scroll-margin-top:20px; }
+    .coverage>h2 { margin-bottom:15px; }
+    .coverage-notes { padding-left:20px; margin:0 0 20px; font-size:.83rem; color:var(--muted); }
+    .coverage-notes li { margin-bottom:6px; }
+    details { border:1px solid var(--line); border-radius:5px; padding:13px 18px; }
+    summary { cursor:pointer; font-size:.8rem; font-weight:650; }
+    .source-statuses { list-style:none; margin:18px 0 0; padding:0; display:grid; grid-template-columns:1fr 1fr; gap:16px 28px; }
+    .source-statuses li { font-size:.73rem; overflow-wrap:anywhere; }
+    .source-statuses li>div { display:flex; flex-wrap:wrap; gap:8px; align-items:center; }
+    .source-statuses li>span,.source-statuses li>p { display:block; color:var(--muted); margin-top:5px; }
+    .availability { font-size:.6rem; text-transform:uppercase; font-weight:700; letter-spacing:.03em; }
+    .available { color:#31714f; }
+    .unavailable { color:#97601b; }
+    .report-footer { display:flex; flex-wrap:wrap; justify-content:space-between; gap:8px 24px; color:var(--muted); font-size:.68rem; padding-top:25px; }
+    .sr-only { position:absolute; width:1px; height:1px; padding:0; margin:-1px; overflow:hidden; clip:rect(0,0,0,0); white-space:nowrap; border:0; }
+    @media(max-width:900px) { .layout { grid-template-columns:minmax(0,1fr); gap:12px; } .sidebar { display:grid; grid-template-columns:1fr 1fr; gap:28px; } }
+    @media(max-width:580px) { .page { padding:0 18px 26px; } .masthead { gap:12px; padding-top:20px; } .brand-note { font-size:.6rem; max-width:135px; } .hero { padding-top:26px; } .hero-deck { font-size:1rem; } .story { padding:23px 20px 20px; } .story h3 { font-size:1.45rem; } .sidebar,.source-statuses { grid-template-columns:1fr; } .sidebar { gap:0; } .report-meta { display:block; } .report-meta>span { display:block; margin-top:6px; } }
+    @media print { body { background:white; font-size:10pt; } .page { max-width:none; padding:0; } .layout { display:block; } .sidebar { display:block; } .story { break-inside:avoid; border-radius:0; padding:18px 20px; } .story h3 { font-size:17pt; } a { color:inherit; } h1 { font-size:30pt; } .hero { padding-top:20px; } .source-list { columns:2; column-gap:28px; } .source-list li { break-inside:avoid; } details:not([open])>.source-statuses { display:none; } .demo-notice,.coverage-notice { print-color-adjust:exact; } }
+  </style>
+</head>
+<body>
+  <div class="page">
+    <header class="masthead"><div class="brand">FINSUM</div><p class="brand-note">Global developments<br>US &amp; European equities</p></header>
+    
+    <main>
+      <section class="hero" aria-labelledby="report-title">
+        <p class="eyebrow">Thursday, 10 December 2026 · Europe/Berlin</p>
+        <h1 id="report-title">Morning briefing</h1>
+        <p class="hero-deck">The Federal Reserve raised rates and signaled further increases, while AI chip demand supported sales at Broadcom and TSMC. Investors also face unresolved US funding and trade-policy risks.</p>
+        <div class="overview-sources"><span>Overview sources</span> <a class="citation" href="#source-1" aria-label="Source 1: Guardian Business">[1]</a> <a class="citation" href="#source-2" aria-label="Source 2: CNBC World">[2]</a> <a class="citation" href="#source-3" aria-label="Source 3: CNBC World">[3]</a> <a class="citation" href="#source-4" aria-label="Source 4: Guardian World">[4]</a> <a class="citation" href="#source-5" aria-label="Source 5: CNBC World">[5]</a></div>
+        <div class="report-meta"><span><strong>Generated</strong> <time datetime="2026-12-10T08:00:27.737Z">10 Dec 2026, 09:00 CET</time></span><span><strong>Coverage</strong> <time datetime="2026-12-09T15:00:38.693Z">09 Dec 2026, 16:00 CET</time> – <time datetime="2026-12-10T08:00:05.398Z">10 Dec 2026, 09:00 CET</time></span></div>
+      </section>
+      
+      <div class="layout">
+        <section class="developments" aria-labelledby="developments-title">
+          <h2 class="section-heading" id="developments-title">Material developments</h2>
+          <article class="story" aria-labelledby="story-1">
+      <div class="story-meta"><span class="story-number">01</span><span class="status updated">Updated</span></div>
+      <h3 id="story-1">Fed raises rates and signals more increases</h3>
+      <p class="facts">The Fed unanimously raised its policy rate by a quarter percentage point to 4%–4.25%, its second increase this year, and signaled further hikes next year as it seeks to curb inflation.</p>
+      
+      <div class="impact"><h4>Why it matters</h4><p>Higher rates can pressure equity valuations and financing costs, particularly for rate-sensitive businesses.</p></div>
+      <ul class="market-tags" aria-label="Affected markets and sectors"><li>US equities</li><li>US bonds</li><li>European equities</li></ul>
+      <p class="uncertainty"><strong>What remains uncertain</strong> Further increases are a signal, not a commitment to a specific rate path.</p>
+      <div class="story-sources"><span>Sources</span> <a class="citation" href="#source-1" aria-label="Source 1: Guardian Business">[1]</a> <a class="citation" href="#source-6" aria-label="Source 6: CNBC World">[6]</a></div>
+    </article><article class="story" aria-labelledby="story-2">
+      <div class="story-meta"><span class="story-number">02</span><span class="status new">New</span></div>
+      <h3 id="story-2">AI chip demand lifts Broadcom and TSMC sales</h3>
+      <p class="facts">CNBC reports that Broadcom beat earnings expectations and issued strong guidance as AI chip sales rose 245%. TSMC’s November sales jumped amid strong global AI chip demand.</p>
+      
+      <div class="impact"><h4>Why it matters</h4><p>The reports provide evidence of demand across the AI semiconductor supply chain, relevant to long-term earnings expectations for chip designers, manufacturers and equipment suppliers.</p></div>
+      <ul class="market-tags" aria-label="Affected markets and sectors"><li>US semiconductors</li><li>European semiconductor equipment</li><li>Taiwan equities</li></ul>
+      <p class="uncertainty"><strong>What remains uncertain</strong> The supplied reports do not provide the detailed earnings figures, guidance or TSMC sales comparison needed to assess their magnitude beyond the stated growth.</p>
+      <div class="story-sources"><span>Sources</span> <a class="citation" href="#source-2" aria-label="Source 2: CNBC World">[2]</a> <a class="citation" href="#source-3" aria-label="Source 3: CNBC World">[3]</a></div>
+    </article><article class="story" aria-labelledby="story-3">
+      <div class="story-meta"><span class="story-number">03</span><span class="status updated">Updated</span></div>
+      <h3 id="story-3">Nvidia files delayed report and lists investigations</h3>
+      <p class="facts">Nvidia filed its delayed quarterly report by an extended deadline. The filing lists government investigations; CNBC identifies the SEC, Justice Department and Commerce Department as investigating matters related to Megaspeed and others. The Guardian reports that CEO Jensen Huang will be paid $1 annually after relinquishing unvested equity awards valued at $189 million.</p>
+      
+      <div class="impact"><h4>Why it matters</h4><p>The filing resolves the immediate reporting delay, but investigations and governance issues remain relevant to investors’ assessment of risk.</p></div>
+      <ul class="market-tags" aria-label="Affected markets and sectors"><li>Nvidia</li><li>US semiconductors</li></ul>
+      <p class="uncertainty"><strong>What remains uncertain</strong> The supplied reports do not establish the investigations’ outcomes or potential financial consequences.</p>
+      <div class="story-sources"><span>Sources</span> <a class="citation" href="#source-7" aria-label="Source 7: CNBC World">[7]</a> <a class="citation" href="#source-8" aria-label="Source 8: Guardian Business">[8]</a></div>
+    </article><article class="story" aria-labelledby="story-4">
+      <div class="story-meta"><span class="story-number">04</span><span class="status new">New</span></div>
+      <h3 id="story-4">Former Supermicro director alleges retaliation over China deal</h3>
+      <p class="facts">A former sales director sued Supermicro and CEO Charles Liang, alleging he was fired after flagging a possible export violation involving Nvidia chips.</p>
+      
+      <div class="impact"><h4>Why it matters</h4><p>The case adds a compliance risk for investors in server and chip supply chains exposed to cross-border technology trade.</p></div>
+      <ul class="market-tags" aria-label="Affected markets and sectors"><li>Supermicro</li><li>Nvidia</li><li>US technology hardware</li></ul>
+      <p class="uncertainty"><strong>What remains uncertain</strong> The claims are allegations; the supplied report does not establish a violation or the defendants’ response.</p>
+      <div class="story-sources"><span>Sources</span> <a class="citation" href="#source-9" aria-label="Source 9: CNBC World">[9]</a></div>
+    </article><article class="story" aria-labelledby="story-5">
+      <div class="story-meta"><span class="story-number">05</span><span class="status new">New</span></div>
+      <h3 id="story-5">House passes proposed Chinese-vehicle ban</h3>
+      <p class="facts">The US House passed a bill to ban Chinese vehicles in the US through at least 2042, CNBC reports. Legislators and auto executives have cited national security and protection against unfair business practices as reasons for the ban.</p>
+      
+      <div class="impact"><h4>Why it matters</h4><p>If enacted, the measure could reshape competition and trade access in the US auto market, with implications for US and European manufacturers.</p></div>
+      <ul class="market-tags" aria-label="Affected markets and sectors"><li>US automakers</li><li>European automakers</li><li>Auto supply chains</li></ul>
+      <p class="uncertainty"><strong>What remains uncertain</strong> The House vote does not make the proposal law; the supplied excerpt does not detail its scope or next legislative steps.</p>
+      <div class="story-sources"><span>Sources</span> <a class="citation" href="#source-5" aria-label="Source 5: CNBC World">[5]</a></div>
+    </article><article class="story" aria-labelledby="story-6">
+      <div class="story-meta"><span class="story-number">06</span><span class="status updated">Updated</span></div>
+      <h3 id="story-6">House passes stopgap as Senate funding path remains unclear</h3>
+      <p class="facts">The House approved a stopgap funding measure by 344–74 after the Senate failed to advance its year-end omnibus bill. Funding is due to lapse at the end of Friday, according to CNBC.</p>
+      
+      <div class="impact"><h4>Why it matters</h4><p>A shutdown could disrupt government operations if Congress fails to extend funding.</p></div>
+      <ul class="market-tags" aria-label="Affected markets and sectors"><li>US equities</li><li>US government contractors</li></ul>
+      <p class="uncertainty"><strong>What remains uncertain</strong> The stopgap’s fate in the Senate remains unclear.</p>
+      <div class="story-sources"><span>Sources</span> <a class="citation" href="#source-4" aria-label="Source 4: Guardian World">[4]</a> <a class="citation" href="#source-10" aria-label="Source 10: CNBC World">[10]</a></div>
+    </article><article class="story" aria-labelledby="story-7">
+      <div class="story-meta"><span class="story-number">07</span><span class="status new">New</span></div>
+      <h3 id="story-7">US existing-home sales fall sharply</h3>
+      <p class="facts">Existing-home sales fell nearly 15% in November, CNBC reports, while prices also declined. Mortgage rates remained elevated and supply stayed lower.</p>
+      
+      <div class="impact"><h4>Why it matters</h4><p>Sustained weakness in transactions could weigh on housing-related businesses, including brokers, lenders and home-improvement retailers.</p></div>
+      <ul class="market-tags" aria-label="Affected markets and sectors"><li>US housing</li><li>US homebuilders</li><li>US home-improvement retailers</li></ul>
+      <p class="uncertainty"><strong>What remains uncertain</strong> The supplied excerpt does not specify the comparison period for the sales decline or quantify the price change.</p>
+      <div class="story-sources"><span>Sources</span> <a class="citation" href="#source-11" aria-label="Source 11: CNBC World">[11]</a></div>
+    </article>
+        </section>
+        <aside class="sidebar" aria-label="Upcoming events and source references">
+          <section class="sidebar-section" aria-labelledby="upcoming-title"><h2 class="section-heading" id="upcoming-title">What to watch next</h2><p class="muted">No upcoming events were confirmed by the collected sources. This is not a complete economic calendar.</p></section>
+          <section class="sidebar-section" aria-labelledby="sources-title"><h2 class="section-heading" id="sources-title">Sources &amp; further reading</h2><ol class="source-list"><li id="source-1"><span class="source-name">Guardian Business</span><a class="source-title" href="https://www.theguardian.com/business/2026/dec/09/fed-interest-rates-inflation" target="_blank" rel="noopener noreferrer">Fed votes to raise interest rates for second time this year in bid to curb inflation<span class="sr-only"> (opens in a new tab)</span></a><span class="source-date"><time datetime="2026-12-09T22:49:18.000Z">09 Dec 2026, 23:49 CET</time></span></li><li id="source-2"><span class="source-name">CNBC World</span><a class="source-title" href="https://www.cnbc.com/2026/12/09/broadcom-avgo-q4-2026-earnings-report.html" target="_blank" rel="noopener noreferrer">Broadcom beats on earnings and issues strong guidance as AI chip sales soar 245%<span class="sr-only"> (opens in a new tab)</span></a><span class="source-date"><time datetime="2026-12-09T23:12:12.000Z">10 Dec 2026, 00:12 CET</time></span></li><li id="source-3"><span class="source-name">CNBC World</span><a class="source-title" href="https://www.cnbc.com/2026/12/10/tsmcs-trade-surge-november.html" target="_blank" rel="noopener noreferrer">TSMC’s November sales jump as AI chip demand stays strong<span class="sr-only"> (opens in a new tab)</span></a><span class="source-date"><time datetime="2026-12-10T05:56:26.000Z">10 Dec 2026, 06:56 CET</time></span></li><li id="source-4"><span class="source-name">Guardian World</span><a class="source-title" href="https://www.theguardian.com/us-news/2026/dec/09/house-government-funding-bill" target="_blank" rel="noopener noreferrer">US House approves stopgap funding measure to avert government shutdown<span class="sr-only"> (opens in a new tab)</span></a><span class="source-date"><time datetime="2026-12-10T00:46:09.000Z">10 Dec 2026, 01:46 CET</time></span></li><li id="source-5"><span class="source-name">CNBC World</span><a class="source-title" href="https://www.cnbc.com/2026/12/09/connected-vehicle-security-act-china-cars.html" target="_blank" rel="noopener noreferrer">House passes bill to ban Chinese vehicles in the U.S. through at least 2042<span class="sr-only"> (opens in a new tab)</span></a><span class="source-date"><time datetime="2026-12-09T23:24:09.000Z">10 Dec 2026, 00:24 CET</time></span></li><li id="source-6"><span class="source-name">CNBC World</span><a class="source-title" href="https://www.cnbc.com/2026/12/09/fed-rate-decision-warshs-press-conference-takeaways.html" target="_blank" rel="noopener noreferrer">Here are the five key takeaways from the Fed rate decision and Warsh&#39;s press conference<span class="sr-only"> (opens in a new tab)</span></a><span class="source-date"><time datetime="2026-12-09T22:10:57.000Z">09 Dec 2026, 23:10 CET</time></span></li><li id="source-7"><span class="source-name">CNBC World</span><a class="source-title" href="https://www.cnbc.com/2026/12/09/nvidia-files-delayed-10-q-after-jensen-huang-return.html" target="_blank" rel="noopener noreferrer">Nvidia says in delayed 10-Q that SEC, DOJ and Commerce are investigating matters related to Megaspeed and others<span class="sr-only"> (opens in a new tab)</span></a><span class="source-date"><time datetime="2026-12-09T23:53:13.000Z">10 Dec 2026, 00:53 CET</time></span></li><li id="source-8"><span class="source-name">Guardian Business</span><a class="source-title" href="https://www.theguardian.com/technology/2026/dec/09/jensen-huang-paid-1-a-year-nvidia-delayed-filing" target="_blank" rel="noopener noreferrer">Jensen Huang to be paid $1 a year, Nvidia says in delayed filing<span class="sr-only"> (opens in a new tab)</span></a><span class="source-date"><time datetime="2026-12-09T23:38:18.000Z">10 Dec 2026, 00:38 CET</time></span></li><li id="source-9"><span class="source-name">CNBC World</span><a class="source-title" href="https://www.cnbc.com/2026/12/10/supermicro-china-nvidia-chip-lawsuit.html" target="_blank" rel="noopener noreferrer">Former Supermicro sales director sues, alleging he was fired after flagging a China deal involving Nvidia chips<span class="sr-only"> (opens in a new tab)</span></a><span class="source-date"><time datetime="2026-12-10T07:18:01.000Z">10 Dec 2026, 08:18 CET</time></span></li><li id="source-10"><span class="source-name">CNBC World</span><a class="source-title" href="https://www.cnbc.com/2026/12/09/house-senate-government-shutdown.html" target="_blank" rel="noopener noreferrer">Senate stumbles on funding proposal, as shutdown looms<span class="sr-only"> (opens in a new tab)</span></a><span class="source-date"><time datetime="2026-12-10T00:08:43.000Z">10 Dec 2026, 01:08 CET</time></span></li><li id="source-11"><span class="source-name">CNBC World</span><a class="source-title" href="https://www.cnbc.com/2026/12/09/november-home-sales-plunge-even-as-prices-finally-fall.html" target="_blank" rel="noopener noreferrer">November home sales plunge nearly 15%, even as prices finally fall<span class="sr-only"> (opens in a new tab)</span></a><span class="source-date"><time datetime="2026-12-09T15:58:44.000Z">09 Dec 2026, 16:58 CET</time></span></li></ol></section>
+        </aside>
+      </div>
+      <section class="coverage" id="coverage" aria-labelledby="coverage-title"><h2 id="coverage-title">Coverage &amp; context</h2><ul class="coverage-notes"><li>Public English-language feeds provide selective coverage, not a complete global news or economic-calendar service.</li><li>Social statements are included only when reported by the news sources; there is no direct X or Truth Social collection.</li></ul><details><summary>Source collection status · 8 of 8 available</summary><ul class="source-statuses"><li><div><span class="availability available">Available</span><strong>BBC World</strong></div><span>Last successful collection: <time datetime="2026-12-10T08:00:00.121Z">10 Dec 2026, 09:00 CET</time></span></li><li><div><span class="availability available">Available</span><strong>BBC Business</strong></div><span>Last successful collection: <time datetime="2026-12-10T08:00:00.975Z">10 Dec 2026, 09:00 CET</time></span></li><li><div><span class="availability available">Available</span><strong>Guardian World</strong></div><span>Last successful collection: <time datetime="2026-12-10T08:00:01.530Z">10 Dec 2026, 09:00 CET</time></span></li><li><div><span class="availability available">Available</span><strong>Guardian Business</strong></div><span>Last successful collection: <time datetime="2026-12-10T08:00:02.074Z">10 Dec 2026, 09:00 CET</time></span></li><li><div><span class="availability available">Available</span><strong>CNBC World</strong></div><span>Last successful collection: <time datetime="2026-12-10T08:00:02.604Z">10 Dec 2026, 09:00 CET</time></span></li><li><div><span class="availability available">Available</span><strong>Federal Reserve</strong></div><span>Last successful collection: <time datetime="2026-12-10T08:00:03.160Z">10 Dec 2026, 09:00 CET</time></span></li><li><div><span class="availability available">Available</span><strong>ECB</strong></div><span>Last successful collection: <time datetime="2026-12-10T08:00:03.547Z">10 Dec 2026, 09:00 CET</time></span></li><li><div><span class="availability available">Available</span><strong>BEA</strong></div><span>Last successful collection: <time datetime="2026-12-10T08:00:04.073Z">10 Dec 2026, 09:00 CET</time></span></li></ul></details></section>
+      <section class="disclosures" id="disclosures" aria-labelledby="disclosure-title"><h2 id="disclosure-title">Newly disclosed trades</h2><p class="muted">Collected as of <time datetime="2026-12-10T08:00:27.751Z">10 Dec 2026, 09:00 CET</time> · 5 entries selected from 4024 unreported transaction records in the recent filing window.</p><p class="disclosure-warning">Disclosure coverage is incomplete. Source availability and pending documents are shown below.</p><div class="disclosure-grid"><article class="disclosure-item"><div class="disclosure-heading"><span class="status new">purchase</span><span>stock</span></div><h3>S&amp;P Global Inc. Common Stock (SPGI)</h3><p class="disclosure-person">Carol Devine Miller · House member · Owner: spouse</p><p class="disclosure-amount">$15,001 – $50,000 <span>USD</span></p><p class="muted">disclosed range · Traded 02 Nov 2026 · Filed 07 Dec 2026</p><p class="disclosure-link"><a href="https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037987.pdf" target="_blank" rel="noopener noreferrer">Original disclosure<span class="sr-only"> (opens in a new tab)</span></a></p></article><article class="disclosure-item"><div class="disclosure-heading"><span class="status new">purchase</span><span>stock</span></div><h3>3M Company Common Stock (MMM)</h3><p class="disclosure-person">Maria Elvira Salazar · House member · Owner: not specified</p><p class="disclosure-amount">$1,001 – $15,000 <span>USD</span></p><p class="muted">disclosed range · Traded 05 Nov 2026 · Filed 08 Dec 2026</p><p class="disclosure-link"><a href="https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037940.pdf" target="_blank" rel="noopener noreferrer">Original disclosure<span class="sr-only"> (opens in a new tab)</span></a></p></article><article class="disclosure-item"><div class="disclosure-heading"><span class="status new">purchase</span><span>stock</span></div><h3>Chiron Real Estate Inc. (XRN)</h3><p class="disclosure-person">Decker Mark Okey Jr · CEO and President · Owner: reported owners</p><p class="disclosure-amount">≈ $96,551.4 <span>USD</span></p><p class="muted">shares × reported price · Traded 02 Dec 2026 · Filed 04 Dec 2026</p><p class="disclosure-flags">2 distinct reporting groups disclosed purchases within seven days</p><p class="disclosure-link"><a href="https://www.sec.gov/Archives/edgar/data/1533615/0001628280-26-077478.txt" target="_blank" rel="noopener noreferrer">Original disclosure<span class="sr-only"> (opens in a new tab)</span></a></p></article><article class="disclosure-item"><div class="disclosure-heading"><span class="status new">purchase</span><span>stock</span></div><h3>Primis Financial Corp. (FRST)</h3><p class="disclosure-person">Saunders Jason Brock · Director · Owner: reported owners</p><p class="disclosure-amount">≈ $6,945 <span>USD</span></p><p class="muted">shares × reported price · Traded 01 Dec 2026 · Filed 03 Dec 2026</p><p class="disclosure-flags">2 distinct reporting groups disclosed purchases within seven days</p><p class="disclosure-link"><a href="https://www.sec.gov/Archives/edgar/data/1325670/0001193125-26-487327.txt" target="_blank" rel="noopener noreferrer">Original disclosure<span class="sr-only"> (opens in a new tab)</span></a></p></article><article class="disclosure-item"><div class="disclosure-heading"><span class="status new">purchase</span><span>stock</span></div><h3>Loma Negra Compania Industrial Argentina Sociedad Anonima (LOMA)</h3><p class="disclosure-person">Mindlin Marcos Marcelo · Director · Owner: reported owners</p><p class="disclosure-amount">≈ $28,999,917.9 <span>USD</span></p><p class="muted">shares × reported price · Traded 03 Dec 2026 · Filed 04 Dec 2026</p><p class="disclosure-link"><a href="https://www.sec.gov/Archives/edgar/data/1711375/0002022936-26-000021.txt" target="_blank" rel="noopener noreferrer">Original disclosure<span class="sr-only"> (opens in a new tab)</span></a></p></article></div><details class="disclosure-coverage"><summary>Disclosure source coverage</summary><ul><li><strong>US House</strong> · available · Index through 10 Dec 2026<p>Filings found: 19 · Parsed: 15 · Pending: 0 · Needs review: 4 · Transaction records: 123</p></li><li><strong>Company officers and directors</strong> · delayed · Index through 04 Dec 2026<p>Filings found: 3074 · Parsed: 3074 · Pending: 0 · Needs review: 0 · Transaction records: 6919</p><p>SEC index is published only through 2026-12-04</p></li><li><strong>US Senate</strong> · unavailable<p>Filings found: 0 · Parsed: 0 · Pending: 0 · Needs review: 0 · Transaction records: 0</p><p>HTTP 403 from efdsearch.senate.gov</p></li></ul></details><ul class="disclosure-notes"><li>Congressional trade disclosures may arrive weeks after a trade; SEC Form 4 is generally due within two business days.</li><li>Reported amounts may be ranges or calculated from reported shares and prices. Transactions do not establish intent or predict future returns.</li><li>Company coverage includes officers and directors reporting on SEC Form 4, across all issuers in the accessible daily indexes.</li></ul></section>
+    </main>
+    <footer class="report-footer"><span>Finsum · 2026-12-10_09-00 · All display times Europe/Berlin</span><span>Estimated AI cost: $0.0686 USD</span></footer>
+  </div>
+</body>
+</html>
