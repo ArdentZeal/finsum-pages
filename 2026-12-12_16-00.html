@@ -1,0 +1,231 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+  <title>Afternoon briefing · Saturday, 12 December 2026 · Finsum</title>
+  <style>
+    :root { color-scheme: light; --ink:#18342f; --muted:#596a65; --paper:#f2f3ee; --line:#d9e0d7; --green:#225448; --gold:#986519; }
+    * { box-sizing:border-box; }
+    html { scroll-behavior:smooth; }
+    body { margin:0; background:var(--paper); color:var(--ink); font:16px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif; }
+    a { color:#225448; text-decoration-thickness:1px; text-underline-offset:3px; overflow-wrap:anywhere; }
+    a:hover { color:#103e30; }
+    a:focus-visible, summary:focus-visible { outline:3px solid #aa7626; outline-offset:4px; }
+    h1,h2,h3,h4,p { margin:0; }
+    h1,h2,h3 { line-height:1.22; text-wrap:balance; }
+    h1,h3 { font-family:Georgia,"Times New Roman",serif; font-weight:500; }
+    h1 { font-size:clamp(2.3rem,5vw,3.75rem); letter-spacing:-.045em; margin:12px 0 14px; }
+    h2 { font-size:.78rem; font-weight:750; letter-spacing:.12em; text-transform:uppercase; }
+    h3 { font-size:1.65rem; letter-spacing:-.025em; }
+    h4 { font-size:.8rem; font-weight:750; letter-spacing:.03em; margin-bottom:4px; }
+    .page { max-width:1160px; margin:0 auto; padding:0 36px 36px; }
+    .masthead { border-bottom:2px solid var(--ink); display:flex; align-items:center; justify-content:space-between; gap:24px; padding:26px 0 20px; }
+    .brand { font-size:1.25rem; letter-spacing:.2em; font-weight:850; }
+    .brand-note { font-size:.74rem; letter-spacing:.07em; text-transform:uppercase; color:var(--muted); text-align:right; }
+    .hero { padding:38px 0 28px; }
+    .eyebrow { color:var(--muted); font-size:.8rem; font-weight:650; }
+    .hero-deck { max-width:810px; font-size:1.13rem; line-height:1.65; white-space:pre-line; }
+    .overview-sources { margin-top:10px; font-size:.75rem; color:var(--muted); display:flex; align-items:center; gap:7px; flex-wrap:wrap; }
+    .report-meta { margin-top:22px; display:flex; flex-wrap:wrap; gap:6px 24px; color:var(--muted); font-size:.77rem; }
+    .report-meta strong { color:var(--ink); font-weight:650; }
+    .demo-notice,.coverage-notice { border:1px solid #dab773; background:#fff3d8; padding:13px 18px; margin:20px 0 0; font-size:.85rem; border-radius:5px; }
+    .coverage-notice { background:#fbf5e8; margin:0 0 24px; }
+    .layout { display:grid; grid-template-columns:minmax(0,1fr) 300px; gap:36px; align-items:start; }
+    .section-heading { padding:16px 0; border-top:1px solid var(--line); }
+    .story { background:#fff; border:1px solid var(--line); border-radius:7px; padding:28px 30px 24px; margin-bottom:18px; overflow-wrap:anywhere; }
+    .story-meta { display:flex; align-items:center; gap:14px; margin-bottom:13px; }
+    .story-number { font:500 1.22rem Georgia,serif; color:#76837b; }
+    .status { font-size:.63rem; letter-spacing:.08em; text-transform:uppercase; font-weight:750; border-radius:3px; padding:3px 8px; }
+    .status.new { color:#285248; background:#eaf2ed; }
+    .status.updated { color:#80530f; background:#faf0da; }
+    .facts { margin-top:16px; white-space:pre-line; }
+    .impact { border-left:3px solid #90af9d; padding:1px 0 1px 16px; margin-top:22px; }
+    .impact p { font-size:.94rem; white-space:pre-line; }
+    .market-tags { list-style:none; display:flex; flex-wrap:wrap; gap:6px; padding:0; margin:18px 0 0; }
+    .market-tags li { font-size:.7rem; color:#50625a; border:1px solid #dfe5df; border-radius:3px; padding:2px 8px; }
+    .uncertainty { color:var(--muted); font-size:.82rem; margin-top:18px; white-space:pre-line; }
+    .uncertainty strong { display:block; color:#475d53; font-size:.73rem; margin-bottom:4px; }
+    .story-sources { border-top:1px solid #e8ece6; padding-top:14px; margin-top:20px; font-size:.75rem; display:flex; align-items:center; gap:7px; flex-wrap:wrap; }
+    .story-sources>span:first-child { margin-right:3px; color:var(--muted); }
+    .citation { font-weight:650; text-decoration:none; padding:2px; }
+    .citation:hover { text-decoration:underline; }
+    .source-unavailable { color:#89571b; font-size:.75rem; }
+    .reported-statement { background:#f6f5ef; padding:13px 15px; margin-top:18px; border-radius:4px; font-size:.78rem; }
+    .reported-statement strong { display:block; font-size:.74rem; margin-bottom:3px; }
+    .reported-statement p { color:var(--muted); }
+    .sidebar-section { margin-bottom:30px; }
+    .upcoming-list { list-style:none; margin:0; padding:0; }
+    .upcoming-list li { margin-bottom:20px; padding-bottom:20px; border-bottom:1px solid var(--line); }
+    .event-time { color:var(--muted); font-size:.74rem; font-weight:650; margin-bottom:6px; }
+    .upcoming-list h3 { font-size:1.17rem; margin-bottom:8px; line-height:1.35; }
+    .source-list { margin:0; padding-left:22px; font-size:.79rem; }
+    .source-list li { padding:0 0 20px 3px; scroll-margin-top:20px; overflow-wrap:anywhere; }
+    .source-list li::marker { font-weight:700; color:var(--green); }
+    .references { margin-top:28px; }
+    .references .section-heading { color:var(--muted); }
+    .references .source-list { columns:2; column-gap:36px; }
+    .references .source-list li { break-inside:avoid; }
+    .source-list li:target { background:#fff3d8; border-radius:3px; }
+    .source-name { display:block; text-transform:uppercase; letter-spacing:.04em; font-size:.64rem; font-weight:750; margin-bottom:4px; }
+    .source-title { display:block; line-height:1.5; }
+    .source-date { display:block; color:var(--muted); font-size:.67rem; margin-top:5px; }
+    .muted { color:var(--muted); font-size:.81rem; }
+    .quiet { border:1px solid var(--line); border-radius:7px; background:white; padding:32px; margin-bottom:24px; }
+    .quiet h3 { margin-bottom:12px; }
+    .quiet p { color:var(--muted); font-size:.92rem; }
+    .disclosures { margin:28px 0; padding-top:24px; border-top:1px solid var(--ink); }
+    .disclosures>h2 { margin-bottom:10px; }
+    .disclosure-grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:16px; margin:18px 0; }
+    .disclosure-item { padding:22px; background:white; border:1px solid var(--line); border-radius:7px; overflow-wrap:anywhere; }
+    .disclosure-item h3 { font-size:1.3rem; margin:10px 0; }
+    .disclosure-heading { display:flex; align-items:center; gap:10px; font-size:.75rem; color:var(--muted); }
+    .disclosure-person,.disclosure-link,.disclosure-flags { font-size:.78rem; margin-top:9px; }
+    .disclosure-amount { font-size:1.3rem; margin:12px 0 4px; }
+    .disclosure-amount>span { font-size:.7rem; color:var(--muted); }
+    .disclosure-warning { margin-top:12px; padding:12px 16px; background:#fbf5e8; border:1px solid #dab773; border-radius:5px; font-size:.83rem; }
+    .disclosure-coverage ul,.disclosure-notes { padding-left:20px; font-size:.78rem; color:var(--muted); }
+    .disclosure-coverage li { margin:12px 0; }
+    .disclosure-notes { margin-top:14px; }
+    .trade-group { margin:20px 0; padding:24px 28px; background:white; border:1px solid var(--line); border-radius:7px; }
+    .trade-group h3 { font-size:1.5rem; margin:12px 0; }
+    .trade-group-meta { display:flex; align-items:center; gap:12px; flex-wrap:wrap; }
+    .importance { font-size:.75rem; font-weight:700; color:var(--green); }
+    .trade-group-values { display:flex; flex-wrap:wrap; gap:8px 24px; margin:14px 0; font-size:1.05rem; font-weight:650; }
+    .trade-reasons { padding-left:20px; font-size:.91rem; } .trade-reasons li { margin:8px 0; }
+    .trade-uncertainties { color:var(--muted); padding-left:20px; font-size:.8rem; }
+    .score-details,.trade-members { margin-top:14px; } .score-details p { margin-top:12px; font-size:.78rem; color:var(--muted); }
+    .trade-members .disclosure-grid { margin-bottom:0; } .trade-members .disclosure-item { background:var(--paper); }
+    .trade-reference-heading { font:700 .78rem/1.3 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif; color:var(--muted); margin:10px 0 20px; }
+    .review-coverage { margin-top:12px; }
+    @media(max-width:580px) { .trade-group { padding:20px; } .trade-group-values { display:block; } .trade-group-values span { display:block; } }
+    @media(max-width:580px) { .disclosure-grid { grid-template-columns:1fr; } }
+    @media(max-width:580px) { .references .source-list { columns:1; } }
+    .coverage { margin-top:24px; border-top:1px solid var(--ink); padding-top:22px; scroll-margin-top:20px; }
+    .coverage>h2 { margin-bottom:15px; }
+    .coverage-notes { padding-left:20px; margin:0 0 20px; font-size:.83rem; color:var(--muted); }
+    .coverage-notes li { margin-bottom:6px; }
+    details { border:1px solid var(--line); border-radius:5px; padding:13px 18px; }
+    summary { cursor:pointer; font-size:.8rem; font-weight:650; }
+    .source-statuses { list-style:none; margin:18px 0 0; padding:0; display:grid; grid-template-columns:1fr 1fr; gap:16px 28px; }
+    .source-statuses li { font-size:.73rem; overflow-wrap:anywhere; }
+    .source-statuses li>div { display:flex; flex-wrap:wrap; gap:8px; align-items:center; }
+    .source-statuses li>span,.source-statuses li>p { display:block; color:var(--muted); margin-top:5px; }
+    .availability { font-size:.6rem; text-transform:uppercase; font-weight:700; letter-spacing:.03em; }
+    .available { color:#31714f; }
+    .unavailable { color:#97601b; }
+    .report-footer { display:flex; flex-wrap:wrap; justify-content:space-between; gap:8px 24px; color:var(--muted); font-size:.68rem; padding-top:25px; }
+    .sr-only { position:absolute; width:1px; height:1px; padding:0; margin:-1px; overflow:hidden; clip:rect(0,0,0,0); white-space:nowrap; border:0; }
+    @media(max-width:900px) { .layout { grid-template-columns:minmax(0,1fr); gap:12px; } }
+    @media(max-width:580px) { .page { padding:0 18px 26px; } .masthead { gap:12px; padding-top:20px; } .brand-note { font-size:.6rem; max-width:135px; } .hero { padding-top:26px; } .hero-deck { font-size:1rem; } .story { padding:23px 20px 20px; } .story h3 { font-size:1.45rem; } .sidebar,.source-statuses { grid-template-columns:1fr; } .sidebar { gap:0; } .report-meta { display:block; } .report-meta>span { display:block; margin-top:6px; } }
+    @media print { body { background:white; font-size:10pt; } .page { max-width:none; padding:0; } .layout { display:block; } .sidebar { display:block; } .story { break-inside:avoid; border-radius:0; padding:18px 20px; } .story h3 { font-size:17pt; } a { color:inherit; } h1 { font-size:30pt; } .hero { padding-top:20px; } .source-list { columns:2; column-gap:28px; } .source-list li { break-inside:avoid; } details:not([open])>.source-statuses { display:none; } .demo-notice,.coverage-notice { print-color-adjust:exact; } }
+  </style>
+</head>
+<body>
+  <div class="page">
+    <header class="masthead"><div class="brand">FINSUM</div><p class="brand-note">Global developments<br>US &amp; European equities</p></header>
+    
+    <main>
+      <section class="hero" aria-labelledby="report-title">
+        <p class="eyebrow">Saturday, 12 December 2026 · Europe/Berlin</p>
+        <h1 id="report-title">Afternoon briefing</h1>
+        <p class="hero-deck">Energy shipping and trade restrictions remain key risks for US and European investors. Al Jazeera observed traffic in the Strait of Hormuz despite Iran’s closure claim, while China summoned US automakers over a US vehicle-security bill. Separately, a possible UK water-debt reclassification and Brazil’s revised fiscal package could influence policy and valuations, though neither establishes a market reaction.</p>
+        <div class="overview-sources"><span>Overview sources</span> <a class="citation" href="#source-1" aria-label="Source 1: Al Jazeera Arabic">[1]</a> <a class="citation" href="#source-2" aria-label="Source 2: Channel NewsAsia">[2]</a> <a class="citation" href="#source-3" aria-label="Source 3: Guardian Business">[3]</a> <a class="citation" href="#source-4" aria-label="Source 4: Agência Brasil">[4]</a></div>
+        <div class="report-meta"><span><strong>Generated</strong> <time datetime="2026-12-12T15:03:02.298Z">12 Dec 2026, 16:03 CET</time></span><span><strong>Coverage</strong> <time datetime="2026-12-12T08:00:15.655Z">12 Dec 2026, 09:00 CET</time> – <time datetime="2026-12-12T15:00:23.806Z">12 Dec 2026, 16:00 CET</time></span></div>
+      </section>
+      <aside class="coverage-notice" role="note"><strong>Coverage is incomplete.</strong> <a href="#coverage">Read the coverage notes</a>.</aside>
+      <div class="layout">
+        <section class="developments" aria-labelledby="developments-title">
+          <h2 class="section-heading" id="developments-title">Material developments</h2>
+          <article class="story" aria-labelledby="story-1">
+      <div class="story-meta"><span class="story-number">01</span><span class="status updated">Updated</span></div>
+      <h3 id="story-1">Hormuz traffic observed despite Iranian closure claim</h3>
+      <p class="facts">Al Jazeera says its camera observed maritime traffic in the Strait of Hormuz while Iran declared the strait tightly closed until its demands are met.</p>
+      
+      <div class="impact"><h4>Why it matters</h4><p>Sustained shipping restrictions could affect oil and LNG supply, freight costs and energy-company earnings.</p></div>
+      <ul class="market-tags" aria-label="Affected markets and sectors"><li>Oil</li><li>LNG</li><li>Shipping</li><li>US and European energy equities</li></ul>
+      <p class="uncertainty"><strong>What remains uncertain</strong> The report does not quantify traffic or establish the extent or duration of the claimed closure.</p>
+      <div class="story-sources"><span>Sources</span> <a class="citation" href="#source-1" aria-label="Source 1: Al Jazeera Arabic">[1]</a></div>
+    </article><article class="story" aria-labelledby="story-2">
+      <div class="story-meta"><span class="story-number">02</span><span class="status updated">Updated</span></div>
+      <h3 id="story-2">China summons US automakers over vehicle bill</h3>
+      <p class="facts">China summoned General Motors and other US automakers over a connected-vehicle security bill, Channel NewsAsia reports. The US House unanimously approved the bill, which the outlet says would effectively bar Chinese cars from the US market until at least 2042.</p>
+      
+      <div class="impact"><h4>Why it matters</h4><p>The development highlights potential trade risks for US manufacturers operating in China and Chinese manufacturers seeking US access.</p></div>
+      <ul class="market-tags" aria-label="Affected markets and sectors"><li>US automakers</li><li>Chinese automakers</li></ul>
+      <p class="uncertainty"><strong>What remains uncertain</strong> The bill is not enacted policy; the supplied report does not specify the consequences of the summons.</p>
+      <div class="story-sources"><span>Sources</span> <a class="citation" href="#source-2" aria-label="Source 2: Channel NewsAsia">[2]</a></div>
+    </article><article class="story" aria-labelledby="story-3">
+      <div class="story-meta"><span class="story-number">03</span><span class="status new">New</span></div>
+      <h3 id="story-3">UK reviews water-company debt classification</h3>
+      <p class="facts">The Office for National Statistics is considering whether more than £90 billion of English and Welsh water-company liabilities should be classified as public debt. It said regulatory changes raised the question of whether the companies should be treated as part of the public sector.</p>
+      
+      <div class="impact"><h4>Why it matters</h4><p>Reclassification could increase reported public debt and influence the policy debate around the sector, with potential consequences for utility investors.</p></div>
+      <ul class="market-tags" aria-label="Affected markets and sectors"><li>UK water utilities</li><li>UK government bonds</li></ul>
+      <p class="uncertainty"><strong>What remains uncertain</strong> No classification decision has been reported; reclassification would not itself constitute nationalisation.</p>
+      <div class="story-sources"><span>Sources</span> <a class="citation" href="#source-3" aria-label="Source 3: Guardian Business">[3]</a></div>
+    </article><article class="story" aria-labelledby="story-4">
+      <div class="story-meta"><span class="story-number">04</span><span class="status updated">Updated</span></div>
+      <h3 id="story-4">Brazil’s revised fiscal package has smaller estimated impact</h3>
+      <p class="facts">Agência Brasil estimates the congressional version of Brazil’s fiscal package will affect the 2027 budget by R$70 billion, compared with R$100 billion in the government’s original plan. A separate revenue bill awaiting presidential sanction includes a 5% digital levy on qualifying large technology companies and a 5% tax on income from certain previously exempt securities and fund investments.</p>
+      
+      <div class="impact"><h4>Why it matters</h4><p>The smaller estimated adjustment could matter for Brazilian rates and valuations, while the proposed levies could affect technology companies and investment returns.</p></div>
+      <ul class="market-tags" aria-label="Affected markets and sectors"><li>Brazilian government bonds</li><li>Global technology equities</li><li>Brazilian investment funds</li></ul>
+      <p class="uncertainty"><strong>What remains uncertain</strong> Budget effects are estimates, and the revenue bill still requires presidential sanction. The digital levy has exclusions and possible rate reductions.</p>
+      <div class="story-sources"><span>Sources</span> <a class="citation" href="#source-4" aria-label="Source 4: Agência Brasil">[4]</a></div>
+    </article><article class="story" aria-labelledby="story-5">
+      <div class="story-meta"><span class="story-number">05</span><span class="status new">New</span></div>
+      <h3 id="story-5">Serbian explosives factory blast raises supply questions</h3>
+      <p class="facts">A blast at the Prva Iskra defence-industry factory near Belgrade killed at least 11 people and injured more than 1,600, the Guardian reports. The factory produced TNT and other high explosives. Authorities are investigating possible causes, including sabotage.</p>
+      
+      <div class="impact"><h4>Why it matters</h4><p>Damage could disrupt explosives supply, with possible consequences for defence supply chains.</p></div>
+      <ul class="market-tags" aria-label="Affected markets and sectors"><li>European defence supply chains</li><li>Industrial explosives</li></ul>
+      <p class="uncertainty"><strong>What remains uncertain</strong> The cause and scale or duration of any production interruption are unknown; casualty figures may change.</p>
+      <div class="story-sources"><span>Sources</span> <a class="citation" href="#source-5" aria-label="Source 5: Guardian World">[5]</a> <a class="citation" href="#source-6" aria-label="Source 6: Guardian World">[6]</a></div>
+    </article><article class="story" aria-labelledby="story-6">
+      <div class="story-meta"><span class="story-number">06</span><span class="status new">New</span></div>
+      <h3 id="story-6">Iraq targets higher oil exports</h3>
+      <p class="facts">Iraq aims to raise oil exports above 5 million barrels a day from 4 million currently, Al Jazeera reports, following discoveries in Najaf province with estimated reserves of up to 4 billion barrels.</p>
+      
+      <div class="impact"><h4>Why it matters</h4><p>If achieved, additional exports could influence global oil supply and energy-company earnings.</p></div>
+      <ul class="market-tags" aria-label="Affected markets and sectors"><li>Crude oil</li><li>US and European energy equities</li></ul>
+      <p class="uncertainty"><strong>What remains uncertain</strong> The export increase is a target, not realized supply; the report gives no timetable or development plan.</p>
+      <div class="story-sources"><span>Sources</span> <a class="citation" href="#source-7" aria-label="Source 7: Al Jazeera Arabic">[7]</a></div>
+    </article><article class="story" aria-labelledby="story-7">
+      <div class="story-meta"><span class="story-number">07</span><span class="status new">New</span></div>
+      <h3 id="story-7">India tightens messaging-app SIM rules</h3>
+      <p class="facts">India tightened SIM-binding rules for messaging apps such as WhatsApp, days after dropping an earlier proposal, according to a Channel NewsAsia headline.</p>
+      
+      <div class="impact"><h4>Why it matters</h4><p>New requirements could affect compliance costs and operations for platforms serving India.</p></div>
+      <ul class="market-tags" aria-label="Affected markets and sectors"><li>US technology equities</li><li>India digital services</li></ul>
+      <p class="uncertainty"><strong>What remains uncertain</strong> The supplied article provides no details of the requirements, effective date or commercial impact.</p>
+      <div class="story-sources"><span>Sources</span> <a class="citation" href="#source-8" aria-label="Source 8: Channel NewsAsia">[8]</a></div>
+    </article><article class="story" aria-labelledby="story-8">
+      <div class="story-meta"><span class="story-number">08</span><span class="status new">New</span></div>
+      <h3 id="story-8">Weight-loss drugs could trim UK festive food sales</h3>
+      <p class="facts">Consultancy Baringa estimates that spending changes by GLP-1 users could reduce UK festive food and drink sales by £100 million, the Guardian reports. It suggests as many as 6.75 million adults could use the medicines over the festive period.</p>
+      
+      <div class="impact"><h4>Why it matters</h4><p>A sustained change in purchasing habits could affect grocers and food and beverage producers.</p></div>
+      <ul class="market-tags" aria-label="Affected markets and sectors"><li>UK grocery retail</li><li>UK food and beverages</li></ul>
+      <p class="uncertainty"><strong>What remains uncertain</strong> These are consultancy estimates, not observed sales outcomes; the size and persistence of any effect are uncertain.</p>
+      <div class="story-sources"><span>Sources</span> <a class="citation" href="#source-9" aria-label="Source 9: Guardian Business">[9]</a></div>
+    </article>
+        </section>
+        <aside class="sidebar" aria-label="Upcoming events">
+          <section class="sidebar-section" aria-labelledby="upcoming-title"><h2 class="section-heading" id="upcoming-title">What to watch next</h2><p class="muted">No upcoming events were confirmed by the collected sources. This is not a complete economic calendar.</p></section>
+        </aside>
+      </div>
+      <section class="disclosures" id="disclosures" aria-labelledby="disclosure-title"><h2 id="disclosure-title">Notable disclosed trades</h2><p class="muted">Collected as of <time datetime="2026-12-12T15:03:06.245Z">12 Dec 2026, 16:03 CET</time> · Importance cutoff 70/100. Scores express briefing relevance, not expected returns.</p><p class="disclosure-warning">Disclosure coverage is incomplete. Source availability and missing documents are listed below.</p><p class="muted review-coverage">28 eligible trades reviewed · Verified issuer evidence for 28.</p><p class="muted">No eligible trade groups reached the importance cutoff. This does not establish an absence of trading activity.</p></section>
+      <section class="references" aria-labelledby="sources-title">
+        <h2 class="section-heading" id="sources-title">Sources &amp; further reading</h2><ol class="source-list"><li id="source-1"><span class="source-name">Al Jazeera Arabic</span><a class="source-title" href="https://www.aljazeera.net/video/2026/12/12/%d9%83%d8%a7%d9%85%d9%8a%d8%b1%d8%a7-%d8%a7%d9%84%d8%ac%d8%b2%d9%8a%d8%b1%d8%a9-%d8%aa%d8%b1%d8%b5%d8%af-%d8%ad%d8%b1%d9%83%d8%a9-%d8%a7%d9%84%d9%85%d9%84%d8%a7%d8%ad%d8%a9-3?traffic_source=rss" target="_blank" rel="noopener noreferrer">كاميرا الجزيرة ترصد حركة الملاحة البحرية في مضيق هرمز<span class="sr-only"> (opens in a new tab)</span></a><span class="source-date"><time datetime="2026-12-12T05:38:44.000Z">12 Dec 2026, 06:38 CET</time></span></li><li id="source-2"><span class="source-name">Channel NewsAsia</span><a class="source-title" href="https://www.channelnewsasia.com/east-asia/us-bar-chinese-cars-legislation-china-general-motors-6711966" target="_blank" rel="noopener noreferrer">China summons General Motors, other US automakers over connected-vehicle security Bill<span class="sr-only"> (opens in a new tab)</span></a><span class="source-date"><time datetime="2026-12-12T11:41:00.000Z">12 Dec 2026, 12:41 CET</time></span></li><li id="source-3"><span class="source-name">Guardian Business</span><a class="source-title" href="https://www.theguardian.com/business/2026/dec/12/90bn-of-water-firms-debts-could-be-reclassified-as-uk-governments" target="_blank" rel="noopener noreferrer">£90bn of water firms’ debts could be reclassified as UK government’s<span class="sr-only"> (opens in a new tab)</span></a><span class="source-date"><time datetime="2026-12-12T13:30:47.000Z">12 Dec 2026, 14:30 CET</time></span></li><li id="source-4"><span class="source-name">Agência Brasil</span><a class="source-title" href="https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/entenda-o-que-muda-com-o-pacote-de-ajuste-fiscal" target="_blank" rel="noopener noreferrer">Entenda o que muda com o pacote de ajuste fiscal<span class="sr-only"> (opens in a new tab)</span></a><span class="source-date"><time datetime="2026-12-12T13:00:00.000Z">12 Dec 2026, 14:00 CET</time></span></li><li id="source-5"><span class="source-name">Guardian World</span><a class="source-title" href="https://www.theguardian.com/world/2026/dec/12/huge-blast-at-serbian-explosives-factory-injures-hundreds-and-rips-through-industrial-area" target="_blank" rel="noopener noreferrer">Huge blast at Serbian explosives factory kills at least 11 people<span class="sr-only"> (opens in a new tab)</span></a><span class="source-date"><time datetime="2026-12-12T14:17:52.000Z">12 Dec 2026, 15:17 CET</time></span></li><li id="source-6"><span class="source-name">Guardian World</span><a class="source-title" href="https://www.theguardian.com/world/live/2026/dec/12/serbia-explosvies-factory-blast-belgrade-baric-explosion-latest-news-updates" target="_blank" rel="noopener noreferrer">Eleven dead and 1,600 injured after huge blasts at Serbian explosives factory – live<span class="sr-only"> (opens in a new tab)</span></a><span class="source-date"><time datetime="2026-12-12T14:52:46.000Z">12 Dec 2026, 15:52 CET</time></span></li><li id="source-7"><span class="source-name">Al Jazeera Arabic</span><a class="source-title" href="https://www.aljazeera.net/ebusiness/2026/12/12/%d8%a7%d9%84%d8%b9%d8%b1%d8%a7%d9%82-%d9%8a%d8%b3%d8%aa%d9%87%d8%af%d9%81-%d8%aa%d8%ac%d8%a7%d9%88%d8%b2-%d8%b5%d8%a7%d8%af%d8%b1%d8%a7%d8%aa%d9%87-%d8%a7%d9%84%d9%86%d9%81%d8%b7%d9%8a%d8%a9-5?traffic_source=rss" target="_blank" rel="noopener noreferrer">العراق يستهدف تجاوز صادراته النفطية 5 ملايين برميل يوميا<span class="sr-only"> (opens in a new tab)</span></a><span class="source-date"><time datetime="2026-12-12T11:21:12.000Z">12 Dec 2026, 12:21 CET</time></span></li><li id="source-8"><span class="source-name">Channel NewsAsia</span><a class="source-title" href="https://www.channelnewsasia.com/business/india-tightens-sim-binding-rules-messaging-apps-whatsapp-days-after-dropping-earlier-proposal-6712096" target="_blank" rel="noopener noreferrer">India tightens SIM-binding rules for messaging apps like WhatsApp days after dropping earlier proposal<span class="sr-only"> (opens in a new tab)</span></a><span class="source-date"><time datetime="2026-12-12T14:32:47.000Z">12 Dec 2026, 15:32 CET</time></span></li><li id="source-9"><span class="source-name">Guardian Business</span><a class="source-title" href="https://www.theguardian.com/business/2026/dec/12/weight-loss-drugs-glp-1-uk-festive-food-drinks-sales" target="_blank" rel="noopener noreferrer">Weight-loss drugs could trim £100m from UK festive food and drinks sales<span class="sr-only"> (opens in a new tab)</span></a><span class="source-date"><time datetime="2026-12-12T06:00:29.000Z">12 Dec 2026, 07:00 CET</time></span></li></ol>
+        
+        <details class="disclosure-coverage"><summary>Disclosure source coverage</summary><ul><li><strong>US House</strong> · available · Index through 12 Dec 2026<p>Filings found: 22 · Parsed: 17 · Pending: 0 · Needs review: 5 · Transaction records: 128</p></li><li><strong>Company officers and directors</strong> · delayed · Index through 04 Dec 2026<p>Filings found: 3074 · Parsed: 3074 · Pending: 0 · Needs review: 0 · Transaction records: 6919</p><p>SEC index is published only through 2026-12-04</p></li><li><strong>US Senate</strong> · unavailable<p>Filings found: 0 · Parsed: 0 · Pending: 0 · Needs review: 0 · Transaction records: 0</p><p>HTTP 403 from efdsearch.senate.gov</p></li></ul></details><ul class="disclosure-notes"><li>Congressional trade disclosures may arrive weeks after a trade; SEC Form 4 is generally due within two business days.</li><li>Reported amounts may be ranges or calculated from reported shares and prices. Transactions do not establish intent or predict future returns.</li><li>Company coverage includes officers and directors reporting on SEC Form 4, across all issuers in the accessible daily indexes.</li></ul>
+        <section class="coverage" id="coverage" aria-labelledby="coverage-title"><h2 id="coverage-title">Coverage &amp; context</h2><ul class="coverage-notes"><li>BBC World: collection gap from 2026-12-12T12:05:00.050Z to 2026-12-12T14:05:02.665Z.</li><li>BBC Business: collection gap from 2026-12-12T12:05:00.050Z to 2026-12-12T14:05:02.665Z.</li><li>Guardian World: collection gap from 2026-12-12T12:05:00.050Z to 2026-12-12T14:05:02.665Z.</li><li>Guardian Business: collection gap from 2026-12-12T12:05:01.060Z to 2026-12-12T14:05:03.332Z.</li><li>CNBC World: collection gap from 2026-12-12T12:05:01.060Z to 2026-12-12T14:05:03.332Z.</li><li>Federal Reserve: collection gap from 2026-12-12T12:05:01.060Z to 2026-12-12T14:05:03.332Z.</li><li>ECB: collection gap from 2026-12-12T12:05:01.675Z to 2026-12-12T14:05:03.771Z.</li><li>BEA: collection gap from 2026-12-12T12:05:01.675Z to 2026-12-12T14:05:03.771Z.</li><li>Tagesschau Wirtschaft: collection gap from 2026-12-12T12:05:01.675Z to 2026-12-12T14:05:03.771Z.</li><li>Deutsche Welle: collection gap from 2026-12-12T12:05:02.774Z to 2026-12-12T14:05:04.758Z.</li><li>France 24: collection gap from 2026-12-12T12:05:02.774Z to 2026-12-12T14:05:04.758Z.</li><li>Bank of England: collection gap from 2026-12-12T12:05:02.774Z to 2026-12-12T14:05:04.758Z.</li><li>Bureau of Labor Statistics: collection gap from 2026-12-12T12:05:03.434Z to 2026-12-12T14:05:05.231Z.</li><li>Agência Brasil: collection gap from 2026-12-12T12:05:03.434Z to 2026-12-12T14:05:05.231Z.</li><li>El País: collection gap from 2026-12-12T12:05:03.434Z to 2026-12-12T14:05:05.231Z.</li><li>NHK: collection gap from 2026-12-12T12:05:04.267Z to 2026-12-12T14:05:06.106Z.</li><li>Channel NewsAsia: collection gap from 2026-12-12T12:05:04.267Z to 2026-12-12T14:05:06.106Z.</li><li>Bank of Japan: collection gap from 2026-12-12T12:05:04.267Z to 2026-12-12T14:05:06.106Z.</li><li>Reserve Bank of India: collection gap from 2026-12-12T12:05:05.657Z to 2026-12-12T14:05:06.855Z.</li><li>ABC Australia: collection gap from 2026-12-12T12:05:05.657Z to 2026-12-12T14:05:06.855Z.</li><li>Al Jazeera Arabic: collection gap from 2026-12-12T12:05:05.657Z to 2026-12-12T14:05:06.855Z.</li><li>Al Jazeera English: collection gap from 2026-12-12T12:05:06.294Z to 2026-12-12T14:05:07.752Z.</li><li>AllAfrica: collection gap from 2026-12-12T12:05:06.294Z to 2026-12-12T14:05:07.752Z.</li><li>Statistics South Africa: collection gap from 2026-12-12T10:05:45.895Z to 2026-12-12T12:05:06.294Z.</li><li>Statistics South Africa: collection gap from 2026-12-12T12:05:06.294Z to 2026-12-12T14:05:07.752Z.</li><li>Europe: regional research incomplete; 87 article(s) unreviewed.</li><li>Public multilingual feeds provide selective coverage, not a complete global news or economic-calendar service.</li><li>Social statements are included only when reported by the news sources; there is no direct X or Truth Social collection.</li><li>europe: Translation verification failed for https://elpais.com/internacional/2026-12-12/el-primer-ministro-de-belgica-anuncia-su-dimision-tras-otro-fracaso-en-la-negociacion-presupuestaria.html: The El País translation and attributed facts are supported. The separate assertion about ABC’s reporting cannot be verified because its source text was not supplied.</li><li>europe: Translation verification failed for https://www.dw.com/de/feuerpausen-im-ukraine-krieg-r%C3%BCcken-n%C3%A4her/a-80207805?maca=de-rss-de-all-1119-xml-mrss: The source reports openness to holiday pauses, not pauses that have been agreed or implemented. The phrase &#39;reported pauses are temporary&#39; should be conditional.</li></ul><details open><summary>Regional research coverage</summary><ul class="source-statuses"><li><div><span class="availability unavailable">Incomplete</span><strong>Europe</strong></div><span>97 of 184 eligible articles reviewed · 27 reused · 87 unreviewed</span></li><li><div><span class="availability available">Complete</span><strong>Americas</strong></div><span>179 of 179 eligible articles reviewed · 96 reused · 0 unreviewed</span></li><li><div><span class="availability available">Complete</span><strong>Asia-Pacific</strong></div><span>178 of 178 eligible articles reviewed · 102 reused · 0 unreviewed</span></li><li><div><span class="availability available">Complete</span><strong>Rest of world</strong></div><span>177 of 177 eligible articles reviewed · 93 reused · 0 unreviewed</span></li></ul></details><details open><summary>Source collection status · 24 of 24 available</summary><ul class="source-statuses"><li><div><span class="availability available">Available</span><strong>BBC World</strong></div><span>Last successful collection: <time datetime="2026-12-12T15:00:00.291Z">12 Dec 2026, 16:00 CET</time></span></li><li><div><span class="availability available">Available</span><strong>BBC Business</strong></div><span>Last successful collection: <time datetime="2026-12-12T15:00:00.291Z">12 Dec 2026, 16:00 CET</time></span></li><li><div><span class="availability available">Available</span><strong>Guardian World</strong></div><span>Last successful collection: <time datetime="2026-12-12T15:00:00.291Z">12 Dec 2026, 16:00 CET</time></span></li><li><div><span class="availability available">Available</span><strong>Guardian Business</strong></div><span>Last successful collection: <time datetime="2026-12-12T15:00:01.229Z">12 Dec 2026, 16:00 CET</time></span></li><li><div><span class="availability available">Available</span><strong>CNBC World</strong></div><span>Last successful collection: <time datetime="2026-12-12T15:00:01.229Z">12 Dec 2026, 16:00 CET</time></span></li><li><div><span class="availability available">Available</span><strong>Federal Reserve</strong></div><span>Last successful collection: <time datetime="2026-12-12T15:00:01.229Z">12 Dec 2026, 16:00 CET</time></span></li><li><div><span class="availability available">Available</span><strong>ECB</strong></div><span>Last successful collection: <time datetime="2026-12-12T15:00:01.850Z">12 Dec 2026, 16:00 CET</time></span></li><li><div><span class="availability available">Available</span><strong>BEA</strong></div><span>Last successful collection: <time datetime="2026-12-12T15:00:01.850Z">12 Dec 2026, 16:00 CET</time></span></li><li><div><span class="availability available">Available</span><strong>Tagesschau Wirtschaft</strong></div><span>Last successful collection: <time datetime="2026-12-12T15:00:01.850Z">12 Dec 2026, 16:00 CET</time></span></li><li><div><span class="availability available">Available</span><strong>Deutsche Welle</strong></div><span>Last successful collection: <time datetime="2026-12-12T15:00:03.233Z">12 Dec 2026, 16:00 CET</time></span></li><li><div><span class="availability available">Available</span><strong>France 24</strong></div><span>Last successful collection: <time datetime="2026-12-12T15:00:03.233Z">12 Dec 2026, 16:00 CET</time></span></li><li><div><span class="availability available">Available</span><strong>Bank of England</strong></div><span>Last successful collection: <time datetime="2026-12-12T15:00:03.233Z">12 Dec 2026, 16:00 CET</time></span></li><li><div><span class="availability available">Available</span><strong>Bureau of Labor Statistics</strong></div><span>Last successful collection: <time datetime="2026-12-12T15:00:03.980Z">12 Dec 2026, 16:00 CET</time></span></li><li><div><span class="availability available">Available</span><strong>Agência Brasil</strong></div><span>Last successful collection: <time datetime="2026-12-12T15:00:03.980Z">12 Dec 2026, 16:00 CET</time></span></li><li><div><span class="availability available">Available</span><strong>El País</strong></div><span>Last successful collection: <time datetime="2026-12-12T15:00:03.980Z">12 Dec 2026, 16:00 CET</time></span></li><li><div><span class="availability available">Available</span><strong>NHK</strong></div><span>Last successful collection: <time datetime="2026-12-12T15:00:05.040Z">12 Dec 2026, 16:00 CET</time></span></li><li><div><span class="availability available">Available</span><strong>Channel NewsAsia</strong></div><span>Last successful collection: <time datetime="2026-12-12T15:00:05.040Z">12 Dec 2026, 16:00 CET</time></span></li><li><div><span class="availability available">Available</span><strong>Bank of Japan</strong></div><span>Last successful collection: <time datetime="2026-12-12T15:00:05.040Z">12 Dec 2026, 16:00 CET</time></span></li><li><div><span class="availability available">Available</span><strong>Reserve Bank of India</strong></div><span>Last successful collection: <time datetime="2026-12-12T15:00:05.945Z">12 Dec 2026, 16:00 CET</time></span></li><li><div><span class="availability available">Available</span><strong>ABC Australia</strong></div><span>Last successful collection: <time datetime="2026-12-12T15:00:05.945Z">12 Dec 2026, 16:00 CET</time></span></li><li><div><span class="availability available">Available</span><strong>Al Jazeera Arabic</strong></div><span>Last successful collection: <time datetime="2026-12-12T15:00:05.945Z">12 Dec 2026, 16:00 CET</time></span></li><li><div><span class="availability available">Available</span><strong>Al Jazeera English</strong></div><span>Last successful collection: <time datetime="2026-12-12T15:00:06.508Z">12 Dec 2026, 16:00 CET</time></span></li><li><div><span class="availability available">Available</span><strong>AllAfrica</strong></div><span>Last successful collection: <time datetime="2026-12-12T15:00:06.508Z">12 Dec 2026, 16:00 CET</time></span></li><li><div><span class="availability available">Available</span><strong>Statistics South Africa</strong></div><span>Last successful collection: <time datetime="2026-12-12T15:00:06.508Z">12 Dec 2026, 16:00 CET</time></span></li></ul></details></section>
+      </section>
+    </main>
+    <footer class="report-footer"><span>Finsum · 2026-12-12_16-00 · All display times Europe/Berlin</span><span>Estimated AI cost: $0.8779 USD</span></footer>
+  </div>
+</body>
+</html>
